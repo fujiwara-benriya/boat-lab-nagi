@@ -2,7 +2,7 @@
   "date": "2026-12-01",
   "source": "BOAT RACE OFFICIAL WEB resultlist",
   "live": true,
-  "normalized_at": "2026-11-30T19:03:16.203Z",
+  "normalized_at": "2026-12-01T01:51:15.834Z",
   "records": [
     {
       "race_day_id": "2026-12-01-01",
@@ -12,7 +12,7 @@
       "source_url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261201&jcd=01",
       "collection_status": "saved",
       "http_status": 200,
-      "bytes": 26255,
+      "bytes": 26266,
       "title": "結果一覧｜BOAT RACE オフィシャルウェブサイト",
       "has_result_content": true,
       "race_count_detected": 0,
@@ -36,7 +36,7 @@
       "source_url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261201&jcd=02",
       "collection_status": "saved",
       "http_status": 200,
-      "bytes": 14318,
+      "bytes": 14329,
       "title": "BOAT RACE オフィシャルウェブサイト",
       "has_result_content": true,
       "race_count_detected": 0,
@@ -60,7 +60,7 @@
       "source_url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261201&jcd=03",
       "collection_status": "saved",
       "http_status": 200,
-      "bytes": 26332,
+      "bytes": 26343,
       "title": "結果一覧｜BOAT RACE オフィシャルウェブサイト",
       "has_result_content": true,
       "race_count_detected": 0,
@@ -84,7 +84,7 @@
       "source_url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261201&jcd=04",
       "collection_status": "saved",
       "http_status": 200,
-      "bytes": 14318,
+      "bytes": 14329,
       "title": "BOAT RACE オフィシャルウェブサイト",
       "has_result_content": true,
       "race_count_detected": 0,
@@ -108,11 +108,17 @@
       "source_url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261201&jcd=05",
       "collection_status": "saved",
       "http_status": 200,
-      "bytes": 26110,
+      "bytes": 64386,
       "title": "結果一覧｜BOAT RACE オフィシャルウェブサイト",
       "has_result_content": true,
-      "race_count_detected": 0,
-      "races": [],
+      "race_count_detected": 1,
+      "races": [
+        {
+          "race_id": "2026-12-01-05-1",
+          "race_no": 1,
+          "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=1&jcd=05&hd=20261201"
+        }
+      ],
       "raw_saved_files": [
         "data/raw/official/2026-12-01/05/resultlist.html",
         "data/raw/official/2026-12-01/05/metadata.json"
@@ -132,11 +138,17 @@
       "source_url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261201&jcd=06",
       "collection_status": "saved",
       "http_status": 200,
-      "bytes": 26226,
+      "bytes": 64503,
       "title": "結果一覧｜BOAT RACE オフィシャルウェブサイト",
       "has_result_content": true,
-      "race_count_detected": 0,
-      "races": [],
+      "race_count_detected": 1,
+      "races": [
+        {
+          "race_id": "2026-12-01-06-1",
+          "race_no": 1,
+          "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=1&jcd=06&hd=20261201"
+        }
+      ],
       "raw_saved_files": [
         "data/raw/official/2026-12-01/06/resultlist.html",
         "data/raw/official/2026-12-01/06/metadata.json"
@@ -156,7 +168,7 @@
       "source_url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261201&jcd=07",
       "collection_status": "saved",
       "http_status": 200,
-      "bytes": 26243,
+      "bytes": 26254,
       "title": "結果一覧｜BOAT RACE オフィシャルウェブサイト",
       "has_result_content": true,
       "race_count_detected": 0,
@@ -180,7 +192,7 @@
       "source_url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261201&jcd=08",
       "collection_status": "saved",
       "http_status": 200,
-      "bytes": 14318,
+      "bytes": 14329,
       "title": "BOAT RACE オフィシャルウェブサイト",
       "has_result_content": true,
       "race_count_detected": 0,
@@ -204,7 +216,7 @@
       "source_url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261201&jcd=09",
       "collection_status": "saved",
       "http_status": 200,
-      "bytes": 14318,
+      "bytes": 14329,
       "title": "BOAT RACE オフィシャルウェブサイト",
       "has_result_content": true,
       "race_count_detected": 0,
@@ -228,7 +240,7 @@
       "source_url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261201&jcd=10",
       "collection_status": "saved",
       "http_status": 200,
-      "bytes": 14318,
+      "bytes": 14329,
       "title": "BOAT RACE オフィシャルウェブサイト",
       "has_result_content": true,
       "race_count_detected": 0,
@@ -252,11 +264,17 @@
       "source_url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261201&jcd=11",
       "collection_status": "saved",
       "http_status": 200,
-      "bytes": 26062,
+      "bytes": 58130,
       "title": "結果一覧｜BOAT RACE オフィシャルウェブサイト",
       "has_result_content": true,
-      "race_count_detected": 0,
-      "races": [],
+      "race_count_detected": 1,
+      "races": [
+        {
+          "race_id": "2026-12-01-11-1",
+          "race_no": 1,
+          "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=1&jcd=11&hd=20261201"
+        }
+      ],
       "raw_saved_files": [
         "data/raw/official/2026-12-01/11/resultlist.html",
         "data/raw/official/2026-12-01/11/metadata.json"
@@ -276,7 +294,7 @@
       "source_url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261201&jcd=12",
       "collection_status": "saved",
       "http_status": 200,
-      "bytes": 25974,
+      "bytes": 25985,
       "title": "結果一覧｜BOAT RACE オフィシャルウェブサイト",
       "has_result_content": true,
       "race_count_detected": 0,
@@ -300,11 +318,17 @@
       "source_url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261201&jcd=13",
       "collection_status": "saved",
       "http_status": 200,
-      "bytes": 26205,
+      "bytes": 58275,
       "title": "結果一覧｜BOAT RACE オフィシャルウェブサイト",
       "has_result_content": true,
-      "race_count_detected": 0,
-      "races": [],
+      "race_count_detected": 1,
+      "races": [
+        {
+          "race_id": "2026-12-01-13-1",
+          "race_no": 1,
+          "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=1&jcd=13&hd=20261201"
+        }
+      ],
       "raw_saved_files": [
         "data/raw/official/2026-12-01/13/resultlist.html",
         "data/raw/official/2026-12-01/13/metadata.json"
@@ -324,11 +348,37 @@
       "source_url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261201&jcd=14",
       "collection_status": "saved",
       "http_status": 200,
-      "bytes": 26279,
+      "bytes": 93294,
       "title": "結果一覧｜BOAT RACE オフィシャルウェブサイト",
       "has_result_content": true,
-      "race_count_detected": 0,
-      "races": [],
+      "race_count_detected": 5,
+      "races": [
+        {
+          "race_id": "2026-12-01-14-1",
+          "race_no": 1,
+          "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=1&jcd=14&hd=20261201"
+        },
+        {
+          "race_id": "2026-12-01-14-2",
+          "race_no": 2,
+          "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=2&jcd=14&hd=20261201"
+        },
+        {
+          "race_id": "2026-12-01-14-3",
+          "race_no": 3,
+          "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=3&jcd=14&hd=20261201"
+        },
+        {
+          "race_id": "2026-12-01-14-4",
+          "race_no": 4,
+          "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=4&jcd=14&hd=20261201"
+        },
+        {
+          "race_id": "2026-12-01-14-5",
+          "race_no": 5,
+          "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=5&jcd=14&hd=20261201"
+        }
+      ],
       "raw_saved_files": [
         "data/raw/official/2026-12-01/14/resultlist.html",
         "data/raw/official/2026-12-01/14/metadata.json"
@@ -348,7 +398,7 @@
       "source_url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261201&jcd=15",
       "collection_status": "saved",
       "http_status": 200,
-      "bytes": 14318,
+      "bytes": 14329,
       "title": "BOAT RACE オフィシャルウェブサイト",
       "has_result_content": true,
       "race_count_detected": 0,
@@ -372,7 +422,7 @@
       "source_url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261201&jcd=16",
       "collection_status": "saved",
       "http_status": 200,
-      "bytes": 14318,
+      "bytes": 14329,
       "title": "BOAT RACE オフィシャルウェブサイト",
       "has_result_content": true,
       "race_count_detected": 0,
@@ -396,7 +446,7 @@
       "source_url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261201&jcd=17",
       "collection_status": "saved",
       "http_status": 200,
-      "bytes": 14318,
+      "bytes": 14329,
       "title": "BOAT RACE オフィシャルウェブサイト",
       "has_result_content": true,
       "race_count_detected": 0,
@@ -420,7 +470,7 @@
       "source_url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261201&jcd=18",
       "collection_status": "saved",
       "http_status": 200,
-      "bytes": 14318,
+      "bytes": 14329,
       "title": "BOAT RACE オフィシャルウェブサイト",
       "has_result_content": true,
       "race_count_detected": 0,
@@ -444,7 +494,7 @@
       "source_url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261201&jcd=19",
       "collection_status": "saved",
       "http_status": 200,
-      "bytes": 26275,
+      "bytes": 26286,
       "title": "結果一覧｜BOAT RACE オフィシャルウェブサイト",
       "has_result_content": true,
       "race_count_detected": 0,
@@ -468,7 +518,7 @@
       "source_url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261201&jcd=20",
       "collection_status": "saved",
       "http_status": 200,
-      "bytes": 26013,
+      "bytes": 26024,
       "title": "結果一覧｜BOAT RACE オフィシャルウェブサイト",
       "has_result_content": true,
       "race_count_detected": 0,
@@ -492,11 +542,37 @@
       "source_url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261201&jcd=21",
       "collection_status": "saved",
       "http_status": 200,
-      "bytes": 25947,
+      "bytes": 92953,
       "title": "結果一覧｜BOAT RACE オフィシャルウェブサイト",
       "has_result_content": true,
-      "race_count_detected": 0,
-      "races": [],
+      "race_count_detected": 5,
+      "races": [
+        {
+          "race_id": "2026-12-01-21-1",
+          "race_no": 1,
+          "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=1&jcd=21&hd=20261201"
+        },
+        {
+          "race_id": "2026-12-01-21-2",
+          "race_no": 2,
+          "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=2&jcd=21&hd=20261201"
+        },
+        {
+          "race_id": "2026-12-01-21-3",
+          "race_no": 3,
+          "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=3&jcd=21&hd=20261201"
+        },
+        {
+          "race_id": "2026-12-01-21-4",
+          "race_no": 4,
+          "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=4&jcd=21&hd=20261201"
+        },
+        {
+          "race_id": "2026-12-01-21-5",
+          "race_no": 5,
+          "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=5&jcd=21&hd=20261201"
+        }
+      ],
       "raw_saved_files": [
         "data/raw/official/2026-12-01/21/resultlist.html",
         "data/raw/official/2026-12-01/21/metadata.json"
@@ -516,7 +592,7 @@
       "source_url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261201&jcd=22",
       "collection_status": "saved",
       "http_status": 200,
-      "bytes": 14318,
+      "bytes": 14329,
       "title": "BOAT RACE オフィシャルウェブサイト",
       "has_result_content": true,
       "race_count_detected": 0,
@@ -540,7 +616,7 @@
       "source_url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261201&jcd=23",
       "collection_status": "saved",
       "http_status": 200,
-      "bytes": 14318,
+      "bytes": 14329,
       "title": "BOAT RACE オフィシャルウェブサイト",
       "has_result_content": true,
       "race_count_detected": 0,
@@ -564,7 +640,7 @@
       "source_url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261201&jcd=24",
       "collection_status": "saved",
       "http_status": 200,
-      "bytes": 14318,
+      "bytes": 14329,
       "title": "BOAT RACE オフィシャルウェブサイト",
       "has_result_content": true,
       "race_count_detected": 0,
