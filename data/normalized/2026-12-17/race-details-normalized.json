@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T05:47:36.572Z",
-  "race_count": 98,
+  "generated_at": "2026-12-17T12:59:28.160Z",
+  "race_count": 120,
   "races": [
     {
       "race_id": "2026-12-17-03-1",
@@ -11,7 +11,7 @@
       "race_no": 1,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=1&jcd=03&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 58257,
+      "html_bytes": 58094,
       "has_race_detail_content": true,
       "decision_technique": "まくり",
       "weather": {
@@ -44,7 +44,7 @@
       "race_no": 2,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=2&jcd=03&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59434,
+      "html_bytes": 59271,
       "has_race_detail_content": true,
       "decision_technique": "まくり差し",
       "weather": {
@@ -77,7 +77,7 @@
       "race_no": 3,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=3&jcd=03&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59401,
+      "html_bytes": 59237,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -110,7 +110,7 @@
       "race_no": 4,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=4&jcd=03&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59415,
+      "html_bytes": 59252,
       "has_race_detail_content": true,
       "decision_technique": "まくり",
       "weather": {
@@ -143,7 +143,7 @@
       "race_no": 5,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=5&jcd=03&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59411,
+      "html_bytes": 59248,
       "has_race_detail_content": true,
       "decision_technique": "まくり",
       "weather": {
@@ -176,7 +176,7 @@
       "race_no": 6,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=6&jcd=03&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59402,
+      "html_bytes": 59239,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -209,7 +209,7 @@
       "race_no": 7,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=7&jcd=03&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 58255,
+      "html_bytes": 58092,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -242,7 +242,7 @@
       "race_no": 8,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=8&jcd=03&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59413,
+      "html_bytes": 59250,
       "has_race_detail_content": true,
       "decision_technique": "差し",
       "weather": {
@@ -275,14 +275,14 @@
       "race_no": 9,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=9&jcd=03&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 46535,
+      "html_bytes": 59239,
       "has_race_detail_content": true,
-      "decision_technique": "備考",
+      "decision_technique": "逃げ",
       "weather": {
-        "wind_speed_m": null,
-        "wave_height_cm": null,
-        "water_temperature_c": null,
-        "air_temperature_c": null
+        "wind_speed_m": 4,
+        "wave_height_cm": 5,
+        "water_temperature_c": 18,
+        "air_temperature_c": 7
       },
       "sections": {
         "has_payout_section": true,
@@ -301,6 +301,105 @@
       }
     },
     {
+      "race_id": "2026-12-17-03-10",
+      "date": "2026-12-17",
+      "venue_code": "03",
+      "venue_name": "江戸川",
+      "race_no": 10,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=10&jcd=03&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59244,
+      "has_race_detail_content": true,
+      "decision_technique": "逃げ",
+      "weather": {
+        "wind_speed_m": 3,
+        "wave_height_cm": 5,
+        "water_temperature_c": 18,
+        "air_temperature_c": 7
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/03/races/10.html",
+        "data/raw/official/2026-12-17/03/races/10.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
+      "race_id": "2026-12-17-03-11",
+      "date": "2026-12-17",
+      "venue_code": "03",
+      "venue_name": "江戸川",
+      "race_no": 11,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=11&jcd=03&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59247,
+      "has_race_detail_content": true,
+      "decision_technique": "逃げ",
+      "weather": {
+        "wind_speed_m": 3,
+        "wave_height_cm": 5,
+        "water_temperature_c": 18,
+        "air_temperature_c": 7
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/03/races/11.html",
+        "data/raw/official/2026-12-17/03/races/11.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
+      "race_id": "2026-12-17-03-12",
+      "date": "2026-12-17",
+      "venue_code": "03",
+      "venue_name": "江戸川",
+      "race_no": 12,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=12&jcd=03&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59256,
+      "has_race_detail_content": true,
+      "decision_technique": "まくり",
+      "weather": {
+        "wind_speed_m": 2,
+        "wave_height_cm": 5,
+        "water_temperature_c": 18,
+        "air_temperature_c": 7
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/03/races/12.html",
+        "data/raw/official/2026-12-17/03/races/12.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
       "race_id": "2026-12-17-05-1",
       "date": "2026-12-17",
       "venue_code": "05",
@@ -308,7 +407,7 @@
       "race_no": 1,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=1&jcd=05&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59022,
+      "html_bytes": 59061,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -341,7 +440,7 @@
       "race_no": 2,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=2&jcd=05&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59040,
+      "html_bytes": 59079,
       "has_race_detail_content": true,
       "decision_technique": "まくり差し",
       "weather": {
@@ -374,7 +473,7 @@
       "race_no": 3,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=3&jcd=05&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59039,
+      "html_bytes": 59078,
       "has_race_detail_content": true,
       "decision_technique": "まくり差し",
       "weather": {
@@ -407,7 +506,7 @@
       "race_no": 4,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=4&jcd=05&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59036,
+      "html_bytes": 59075,
       "has_race_detail_content": true,
       "decision_technique": "まくり差し",
       "weather": {
@@ -440,7 +539,7 @@
       "race_no": 5,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=5&jcd=05&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59027,
+      "html_bytes": 59066,
       "has_race_detail_content": true,
       "decision_technique": "抜き",
       "weather": {
@@ -473,7 +572,7 @@
       "race_no": 6,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=6&jcd=05&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59019,
+      "html_bytes": 59058,
       "has_race_detail_content": true,
       "decision_technique": "差し",
       "weather": {
@@ -506,7 +605,7 @@
       "race_no": 7,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=7&jcd=05&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59017,
+      "html_bytes": 59056,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -539,7 +638,7 @@
       "race_no": 8,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=8&jcd=05&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59011,
+      "html_bytes": 59050,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -572,7 +671,7 @@
       "race_no": 9,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=9&jcd=05&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59019,
+      "html_bytes": 59058,
       "has_race_detail_content": true,
       "decision_technique": "抜き",
       "weather": {
@@ -598,6 +697,105 @@
       }
     },
     {
+      "race_id": "2026-12-17-05-10",
+      "date": "2026-12-17",
+      "venue_code": "05",
+      "venue_name": "多摩川",
+      "race_no": 10,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=10&jcd=05&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59066,
+      "has_race_detail_content": true,
+      "decision_technique": "逃げ",
+      "weather": {
+        "wind_speed_m": 0,
+        "wave_height_cm": 2,
+        "water_temperature_c": 13,
+        "air_temperature_c": 7
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/05/races/10.html",
+        "data/raw/official/2026-12-17/05/races/10.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
+      "race_id": "2026-12-17-05-11",
+      "date": "2026-12-17",
+      "venue_code": "05",
+      "venue_name": "多摩川",
+      "race_no": 11,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=11&jcd=05&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59058,
+      "has_race_detail_content": true,
+      "decision_technique": "逃げ",
+      "weather": {
+        "wind_speed_m": 0,
+        "wave_height_cm": 2,
+        "water_temperature_c": 13,
+        "air_temperature_c": 8
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/05/races/11.html",
+        "data/raw/official/2026-12-17/05/races/11.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
+      "race_id": "2026-12-17-05-12",
+      "date": "2026-12-17",
+      "venue_code": "05",
+      "venue_name": "多摩川",
+      "race_no": 12,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=12&jcd=05&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59082,
+      "has_race_detail_content": true,
+      "decision_technique": "まくり",
+      "weather": {
+        "wind_speed_m": 0,
+        "wave_height_cm": 1,
+        "water_temperature_c": 13,
+        "air_temperature_c": 8
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/05/races/12.html",
+        "data/raw/official/2026-12-17/05/races/12.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
       "race_id": "2026-12-17-06-1",
       "date": "2026-12-17",
       "venue_code": "06",
@@ -605,7 +803,7 @@
       "race_no": 1,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=1&jcd=06&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59297,
+      "html_bytes": 59277,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -638,7 +836,7 @@
       "race_no": 2,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=2&jcd=06&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59297,
+      "html_bytes": 59277,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -671,7 +869,7 @@
       "race_no": 3,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=3&jcd=06&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59298,
+      "html_bytes": 59278,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -704,7 +902,7 @@
       "race_no": 4,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=4&jcd=06&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59297,
+      "html_bytes": 59277,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -737,7 +935,7 @@
       "race_no": 5,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=5&jcd=06&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59298,
+      "html_bytes": 59278,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -770,7 +968,7 @@
       "race_no": 6,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=6&jcd=06&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59301,
+      "html_bytes": 59281,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -803,7 +1001,7 @@
       "race_no": 7,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=7&jcd=06&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59300,
+      "html_bytes": 59280,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -836,7 +1034,7 @@
       "race_no": 8,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=8&jcd=06&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59295,
+      "html_bytes": 59275,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -869,14 +1067,14 @@
       "race_no": 9,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=9&jcd=06&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 46428,
+      "html_bytes": 59275,
       "has_race_detail_content": true,
-      "decision_technique": "備考",
+      "decision_technique": "逃げ",
       "weather": {
-        "wind_speed_m": null,
-        "wave_height_cm": null,
-        "water_temperature_c": null,
-        "air_temperature_c": null
+        "wind_speed_m": 3,
+        "wave_height_cm": 1,
+        "water_temperature_c": 17,
+        "air_temperature_c": 12
       },
       "sections": {
         "has_payout_section": true,
@@ -895,6 +1093,501 @@
       }
     },
     {
+      "race_id": "2026-12-17-06-10",
+      "date": "2026-12-17",
+      "venue_code": "06",
+      "venue_name": "浜名湖",
+      "race_no": 10,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=10&jcd=06&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59289,
+      "has_race_detail_content": true,
+      "decision_technique": "逃げ",
+      "weather": {
+        "wind_speed_m": 2,
+        "wave_height_cm": 1,
+        "water_temperature_c": 17,
+        "air_temperature_c": 13
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/06/races/10.html",
+        "data/raw/official/2026-12-17/06/races/10.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
+      "race_id": "2026-12-17-06-11",
+      "date": "2026-12-17",
+      "venue_code": "06",
+      "venue_name": "浜名湖",
+      "race_no": 11,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=11&jcd=06&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59286,
+      "has_race_detail_content": true,
+      "decision_technique": "差し",
+      "weather": {
+        "wind_speed_m": 0,
+        "wave_height_cm": 0,
+        "water_temperature_c": 17,
+        "air_temperature_c": 13
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/06/races/11.html",
+        "data/raw/official/2026-12-17/06/races/11.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
+      "race_id": "2026-12-17-06-12",
+      "date": "2026-12-17",
+      "venue_code": "06",
+      "venue_name": "浜名湖",
+      "race_no": 12,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=12&jcd=06&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59310,
+      "has_race_detail_content": true,
+      "decision_technique": "まくり差し",
+      "weather": {
+        "wind_speed_m": 2,
+        "wave_height_cm": 1,
+        "water_temperature_c": 17,
+        "air_temperature_c": 13
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/06/races/12.html",
+        "data/raw/official/2026-12-17/06/races/12.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
+      "race_id": "2026-12-17-07-1",
+      "date": "2026-12-17",
+      "venue_code": "07",
+      "venue_name": "蒲郡",
+      "race_no": 1,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=1&jcd=07&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59030,
+      "has_race_detail_content": true,
+      "decision_technique": "逃げ",
+      "weather": {
+        "wind_speed_m": 1,
+        "wave_height_cm": 0,
+        "water_temperature_c": 14,
+        "air_temperature_c": 11
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/07/races/01.html",
+        "data/raw/official/2026-12-17/07/races/01.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
+      "race_id": "2026-12-17-07-2",
+      "date": "2026-12-17",
+      "venue_code": "07",
+      "venue_name": "蒲郡",
+      "race_no": 2,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=2&jcd=07&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59036,
+      "has_race_detail_content": true,
+      "decision_technique": "逃げ",
+      "weather": {
+        "wind_speed_m": 1,
+        "wave_height_cm": 0,
+        "water_temperature_c": 14,
+        "air_temperature_c": 12
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/07/races/02.html",
+        "data/raw/official/2026-12-17/07/races/02.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
+      "race_id": "2026-12-17-07-3",
+      "date": "2026-12-17",
+      "venue_code": "07",
+      "venue_name": "蒲郡",
+      "race_no": 3,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=3&jcd=07&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59056,
+      "has_race_detail_content": true,
+      "decision_technique": "まくり差し",
+      "weather": {
+        "wind_speed_m": 1,
+        "wave_height_cm": 0,
+        "water_temperature_c": 14,
+        "air_temperature_c": 12
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/07/races/03.html",
+        "data/raw/official/2026-12-17/07/races/03.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
+      "race_id": "2026-12-17-07-4",
+      "date": "2026-12-17",
+      "venue_code": "07",
+      "venue_name": "蒲郡",
+      "race_no": 4,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=4&jcd=07&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59055,
+      "has_race_detail_content": true,
+      "decision_technique": "まくり差し",
+      "weather": {
+        "wind_speed_m": 3,
+        "wave_height_cm": 1,
+        "water_temperature_c": 14,
+        "air_temperature_c": 12
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/07/races/04.html",
+        "data/raw/official/2026-12-17/07/races/04.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
+      "race_id": "2026-12-17-07-5",
+      "date": "2026-12-17",
+      "venue_code": "07",
+      "venue_name": "蒲郡",
+      "race_no": 5,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=5&jcd=07&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59035,
+      "has_race_detail_content": true,
+      "decision_technique": "逃げ",
+      "weather": {
+        "wind_speed_m": 3,
+        "wave_height_cm": 1,
+        "water_temperature_c": 14,
+        "air_temperature_c": 12
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/07/races/05.html",
+        "data/raw/official/2026-12-17/07/races/05.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
+      "race_id": "2026-12-17-07-6",
+      "date": "2026-12-17",
+      "venue_code": "07",
+      "venue_name": "蒲郡",
+      "race_no": 6,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=6&jcd=07&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59031,
+      "has_race_detail_content": true,
+      "decision_technique": "逃げ",
+      "weather": {
+        "wind_speed_m": 3,
+        "wave_height_cm": 1,
+        "water_temperature_c": 14,
+        "air_temperature_c": 11
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/07/races/06.html",
+        "data/raw/official/2026-12-17/07/races/06.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
+      "race_id": "2026-12-17-07-7",
+      "date": "2026-12-17",
+      "venue_code": "07",
+      "venue_name": "蒲郡",
+      "race_no": 7,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=7&jcd=07&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59108,
+      "has_race_detail_content": true,
+      "decision_technique": "まくり差し",
+      "weather": {
+        "wind_speed_m": 1,
+        "wave_height_cm": 0,
+        "water_temperature_c": 14,
+        "air_temperature_c": 12
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/07/races/07.html",
+        "data/raw/official/2026-12-17/07/races/07.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
+      "race_id": "2026-12-17-07-8",
+      "date": "2026-12-17",
+      "venue_code": "07",
+      "venue_name": "蒲郡",
+      "race_no": 8,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=8&jcd=07&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59041,
+      "has_race_detail_content": true,
+      "decision_technique": "差し",
+      "weather": {
+        "wind_speed_m": 2,
+        "wave_height_cm": 1,
+        "water_temperature_c": 14,
+        "air_temperature_c": 11
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/07/races/08.html",
+        "data/raw/official/2026-12-17/07/races/08.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
+      "race_id": "2026-12-17-07-9",
+      "date": "2026-12-17",
+      "venue_code": "07",
+      "venue_name": "蒲郡",
+      "race_no": 9,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=9&jcd=07&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59029,
+      "has_race_detail_content": true,
+      "decision_technique": "逃げ",
+      "weather": {
+        "wind_speed_m": 2,
+        "wave_height_cm": 1,
+        "water_temperature_c": 14,
+        "air_temperature_c": 11
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/07/races/09.html",
+        "data/raw/official/2026-12-17/07/races/09.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
+      "race_id": "2026-12-17-07-10",
+      "date": "2026-12-17",
+      "venue_code": "07",
+      "venue_name": "蒲郡",
+      "race_no": 10,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=10&jcd=07&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59057,
+      "has_race_detail_content": true,
+      "decision_technique": "まくり差し",
+      "weather": {
+        "wind_speed_m": 1,
+        "wave_height_cm": 0,
+        "water_temperature_c": 14,
+        "air_temperature_c": 11
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/07/races/10.html",
+        "data/raw/official/2026-12-17/07/races/10.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
+      "race_id": "2026-12-17-07-11",
+      "date": "2026-12-17",
+      "venue_code": "07",
+      "venue_name": "蒲郡",
+      "race_no": 11,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=11&jcd=07&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59042,
+      "has_race_detail_content": true,
+      "decision_technique": "差し",
+      "weather": {
+        "wind_speed_m": 2,
+        "wave_height_cm": 1,
+        "water_temperature_c": 14,
+        "air_temperature_c": 11
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/07/races/11.html",
+        "data/raw/official/2026-12-17/07/races/11.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
+      "race_id": "2026-12-17-07-12",
+      "date": "2026-12-17",
+      "venue_code": "07",
+      "venue_name": "蒲郡",
+      "race_no": 12,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=12&jcd=07&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59049,
+      "has_race_detail_content": true,
+      "decision_technique": "まくり",
+      "weather": {
+        "wind_speed_m": 2,
+        "wave_height_cm": 1,
+        "water_temperature_c": 14,
+        "air_temperature_c": 11
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/07/races/12.html",
+        "data/raw/official/2026-12-17/07/races/12.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
       "race_id": "2026-12-17-08-1",
       "date": "2026-12-17",
       "venue_code": "08",
@@ -902,7 +1595,7 @@
       "race_no": 1,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=1&jcd=08&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59290,
+      "html_bytes": 59329,
       "has_race_detail_content": true,
       "decision_technique": "まくり",
       "weather": {
@@ -935,7 +1628,7 @@
       "race_no": 2,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=2&jcd=08&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59285,
+      "html_bytes": 59324,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -968,7 +1661,7 @@
       "race_no": 3,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=3&jcd=08&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59279,
+      "html_bytes": 59318,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -1001,7 +1694,7 @@
       "race_no": 4,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=4&jcd=08&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59282,
+      "html_bytes": 59321,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -1034,7 +1727,7 @@
       "race_no": 5,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=5&jcd=08&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59303,
+      "html_bytes": 59342,
       "has_race_detail_content": true,
       "decision_technique": "まくり差し",
       "weather": {
@@ -1067,7 +1760,7 @@
       "race_no": 6,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=6&jcd=08&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59284,
+      "html_bytes": 59323,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -1100,7 +1793,7 @@
       "race_no": 7,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=7&jcd=08&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59315,
+      "html_bytes": 59354,
       "has_race_detail_content": true,
       "decision_technique": "まくり差し",
       "weather": {
@@ -1133,7 +1826,7 @@
       "race_no": 8,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=8&jcd=08&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59279,
+      "html_bytes": 59318,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -1166,7 +1859,7 @@
       "race_no": 9,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=9&jcd=08&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59291,
+      "html_bytes": 59330,
       "has_race_detail_content": true,
       "decision_technique": "差し",
       "weather": {
@@ -1192,6 +1885,105 @@
       }
     },
     {
+      "race_id": "2026-12-17-08-10",
+      "date": "2026-12-17",
+      "venue_code": "08",
+      "venue_name": "常滑",
+      "race_no": 10,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=10&jcd=08&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59336,
+      "has_race_detail_content": true,
+      "decision_technique": "逃げ",
+      "weather": {
+        "wind_speed_m": 1,
+        "wave_height_cm": 0,
+        "water_temperature_c": 13,
+        "air_temperature_c": 12
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/08/races/10.html",
+        "data/raw/official/2026-12-17/08/races/10.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
+      "race_id": "2026-12-17-08-11",
+      "date": "2026-12-17",
+      "venue_code": "08",
+      "venue_name": "常滑",
+      "race_no": 11,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=11&jcd=08&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59331,
+      "has_race_detail_content": true,
+      "decision_technique": "逃げ",
+      "weather": {
+        "wind_speed_m": 1,
+        "wave_height_cm": 0,
+        "water_temperature_c": 13,
+        "air_temperature_c": 12
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/08/races/11.html",
+        "data/raw/official/2026-12-17/08/races/11.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
+      "race_id": "2026-12-17-08-12",
+      "date": "2026-12-17",
+      "venue_code": "08",
+      "venue_name": "常滑",
+      "race_no": 12,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=12&jcd=08&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59361,
+      "has_race_detail_content": true,
+      "decision_technique": "まくり差し",
+      "weather": {
+        "wind_speed_m": 1,
+        "wave_height_cm": 0,
+        "water_temperature_c": 13,
+        "air_temperature_c": 12
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/08/races/12.html",
+        "data/raw/official/2026-12-17/08/races/12.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
       "race_id": "2026-12-17-10-1",
       "date": "2026-12-17",
       "venue_code": "10",
@@ -1199,7 +1991,7 @@
       "race_no": 1,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=1&jcd=10&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 58826,
+      "html_bytes": 58880,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -1232,7 +2024,7 @@
       "race_no": 2,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=2&jcd=10&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 58828,
+      "html_bytes": 58882,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -1265,7 +2057,7 @@
       "race_no": 3,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=3&jcd=10&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 58828,
+      "html_bytes": 58882,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -1298,7 +2090,7 @@
       "race_no": 4,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=4&jcd=10&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 58828,
+      "html_bytes": 58882,
       "has_race_detail_content": true,
       "decision_technique": "抜き",
       "weather": {
@@ -1331,7 +2123,7 @@
       "race_no": 5,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=5&jcd=10&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 58830,
+      "html_bytes": 58884,
       "has_race_detail_content": true,
       "decision_technique": "差し",
       "weather": {
@@ -1364,7 +2156,7 @@
       "race_no": 6,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=6&jcd=10&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 58847,
+      "html_bytes": 58901,
       "has_race_detail_content": true,
       "decision_technique": "まくり差し",
       "weather": {
@@ -1397,7 +2189,7 @@
       "race_no": 7,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=7&jcd=10&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 58849,
+      "html_bytes": 58903,
       "has_race_detail_content": true,
       "decision_technique": "まくり差し",
       "weather": {
@@ -1430,7 +2222,7 @@
       "race_no": 8,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=8&jcd=10&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 58979,
+      "html_bytes": 59033,
       "has_race_detail_content": true,
       "decision_technique": "まくり差し",
       "weather": {
@@ -1463,7 +2255,7 @@
       "race_no": 9,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=9&jcd=10&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 58828,
+      "html_bytes": 58882,
       "has_race_detail_content": true,
       "decision_technique": "差し",
       "weather": {
@@ -1496,7 +2288,7 @@
       "race_no": 10,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=10&jcd=10&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 58851,
+      "html_bytes": 58905,
       "has_race_detail_content": true,
       "decision_technique": "まくり差し",
       "weather": {
@@ -1529,7 +2321,7 @@
       "race_no": 11,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=11&jcd=10&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 58834,
+      "html_bytes": 58888,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -1562,7 +2354,7 @@
       "race_no": 12,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=12&jcd=10&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 58851,
+      "html_bytes": 58905,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -1595,7 +2387,7 @@
       "race_no": 1,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=1&jcd=13&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59139,
+      "html_bytes": 59178,
       "has_race_detail_content": true,
       "decision_technique": "まくり差し",
       "weather": {
@@ -1628,7 +2420,7 @@
       "race_no": 2,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=2&jcd=13&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59120,
+      "html_bytes": 59159,
       "has_race_detail_content": true,
       "decision_technique": "差し",
       "weather": {
@@ -1661,7 +2453,7 @@
       "race_no": 3,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=3&jcd=13&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59124,
+      "html_bytes": 59163,
       "has_race_detail_content": true,
       "decision_technique": "差し",
       "weather": {
@@ -1694,7 +2486,7 @@
       "race_no": 4,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=4&jcd=13&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59121,
+      "html_bytes": 59160,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -1727,7 +2519,7 @@
       "race_no": 5,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=5&jcd=13&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59124,
+      "html_bytes": 59163,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -1760,7 +2552,7 @@
       "race_no": 6,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=6&jcd=13&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59119,
+      "html_bytes": 59158,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -1793,7 +2585,7 @@
       "race_no": 7,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=7&jcd=13&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59142,
+      "html_bytes": 59181,
       "has_race_detail_content": true,
       "decision_technique": "まくり差し",
       "weather": {
@@ -1826,7 +2618,7 @@
       "race_no": 8,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=8&jcd=13&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59124,
+      "html_bytes": 59163,
       "has_race_detail_content": true,
       "decision_technique": "抜き",
       "weather": {
@@ -1852,6 +2644,138 @@
       }
     },
     {
+      "race_id": "2026-12-17-13-9",
+      "date": "2026-12-17",
+      "venue_code": "13",
+      "venue_name": "尼崎",
+      "race_no": 9,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=9&jcd=13&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59161,
+      "has_race_detail_content": true,
+      "decision_technique": "逃げ",
+      "weather": {
+        "wind_speed_m": 2,
+        "wave_height_cm": 0,
+        "water_temperature_c": 11.4,
+        "air_temperature_c": 14
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/13/races/09.html",
+        "data/raw/official/2026-12-17/13/races/09.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
+      "race_id": "2026-12-17-13-10",
+      "date": "2026-12-17",
+      "venue_code": "13",
+      "venue_name": "尼崎",
+      "race_no": 10,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=10&jcd=13&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59171,
+      "has_race_detail_content": true,
+      "decision_technique": "逃げ",
+      "weather": {
+        "wind_speed_m": 2,
+        "wave_height_cm": 0,
+        "water_temperature_c": 11.4,
+        "air_temperature_c": 14.2
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/13/races/10.html",
+        "data/raw/official/2026-12-17/13/races/10.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
+      "race_id": "2026-12-17-13-11",
+      "date": "2026-12-17",
+      "venue_code": "13",
+      "venue_name": "尼崎",
+      "race_no": 11,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=11&jcd=13&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59166,
+      "has_race_detail_content": true,
+      "decision_technique": "逃げ",
+      "weather": {
+        "wind_speed_m": 2,
+        "wave_height_cm": 0,
+        "water_temperature_c": 11.4,
+        "air_temperature_c": 14.4
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/13/races/11.html",
+        "data/raw/official/2026-12-17/13/races/11.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
+      "race_id": "2026-12-17-13-12",
+      "date": "2026-12-17",
+      "venue_code": "13",
+      "venue_name": "尼崎",
+      "race_no": 12,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=12&jcd=13&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59191,
+      "has_race_detail_content": true,
+      "decision_technique": "まくり差し",
+      "weather": {
+        "wind_speed_m": 1,
+        "wave_height_cm": 0,
+        "water_temperature_c": 11.4,
+        "air_temperature_c": 14.5
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/13/races/12.html",
+        "data/raw/official/2026-12-17/13/races/12.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
       "race_id": "2026-12-17-14-1",
       "date": "2026-12-17",
       "venue_code": "14",
@@ -1859,7 +2783,7 @@
       "race_no": 1,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=1&jcd=14&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59074,
+      "html_bytes": 59128,
       "has_race_detail_content": true,
       "decision_technique": "差し",
       "weather": {
@@ -1892,7 +2816,7 @@
       "race_no": 2,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=2&jcd=14&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59071,
+      "html_bytes": 59125,
       "has_race_detail_content": true,
       "decision_technique": "差し",
       "weather": {
@@ -1925,7 +2849,7 @@
       "race_no": 3,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=3&jcd=14&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59077,
+      "html_bytes": 59131,
       "has_race_detail_content": true,
       "decision_technique": "差し",
       "weather": {
@@ -1958,7 +2882,7 @@
       "race_no": 4,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=4&jcd=14&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59066,
+      "html_bytes": 59120,
       "has_race_detail_content": true,
       "decision_technique": "差し",
       "weather": {
@@ -1991,7 +2915,7 @@
       "race_no": 5,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=5&jcd=14&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59064,
+      "html_bytes": 59118,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -2024,7 +2948,7 @@
       "race_no": 6,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=6&jcd=14&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59071,
+      "html_bytes": 59125,
       "has_race_detail_content": true,
       "decision_technique": "差し",
       "weather": {
@@ -2057,7 +2981,7 @@
       "race_no": 7,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=7&jcd=14&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59075,
+      "html_bytes": 59129,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -2090,7 +3014,7 @@
       "race_no": 8,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=8&jcd=14&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59066,
+      "html_bytes": 59120,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -2123,7 +3047,7 @@
       "race_no": 9,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=9&jcd=14&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59069,
+      "html_bytes": 59123,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -2156,7 +3080,7 @@
       "race_no": 10,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=10&jcd=14&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59069,
+      "html_bytes": 59123,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -2189,7 +3113,7 @@
       "race_no": 11,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=11&jcd=14&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59071,
+      "html_bytes": 59125,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -2222,7 +3146,7 @@
       "race_no": 12,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=12&jcd=14&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59071,
+      "html_bytes": 59125,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -2248,6 +3172,402 @@
       }
     },
     {
+      "race_id": "2026-12-17-15-1",
+      "date": "2026-12-17",
+      "venue_code": "15",
+      "venue_name": "丸亀",
+      "race_no": 1,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=1&jcd=15&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59355,
+      "has_race_detail_content": true,
+      "decision_technique": "差し",
+      "weather": {
+        "wind_speed_m": 5,
+        "wave_height_cm": 5,
+        "water_temperature_c": 16,
+        "air_temperature_c": 15
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/15/races/01.html",
+        "data/raw/official/2026-12-17/15/races/01.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
+      "race_id": "2026-12-17-15-2",
+      "date": "2026-12-17",
+      "venue_code": "15",
+      "venue_name": "丸亀",
+      "race_no": 2,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=2&jcd=15&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59350,
+      "has_race_detail_content": true,
+      "decision_technique": "逃げ",
+      "weather": {
+        "wind_speed_m": 5,
+        "wave_height_cm": 5,
+        "water_temperature_c": 16,
+        "air_temperature_c": 15
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/15/races/02.html",
+        "data/raw/official/2026-12-17/15/races/02.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
+      "race_id": "2026-12-17-15-3",
+      "date": "2026-12-17",
+      "venue_code": "15",
+      "venue_name": "丸亀",
+      "race_no": 3,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=3&jcd=15&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59352,
+      "has_race_detail_content": true,
+      "decision_technique": "逃げ",
+      "weather": {
+        "wind_speed_m": 5,
+        "wave_height_cm": 5,
+        "water_temperature_c": 16,
+        "air_temperature_c": 15
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/15/races/03.html",
+        "data/raw/official/2026-12-17/15/races/03.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
+      "race_id": "2026-12-17-15-4",
+      "date": "2026-12-17",
+      "venue_code": "15",
+      "venue_name": "丸亀",
+      "race_no": 4,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=4&jcd=15&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59352,
+      "has_race_detail_content": true,
+      "decision_technique": "差し",
+      "weather": {
+        "wind_speed_m": 5,
+        "wave_height_cm": 5,
+        "water_temperature_c": 16,
+        "air_temperature_c": 15
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/15/races/04.html",
+        "data/raw/official/2026-12-17/15/races/04.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
+      "race_id": "2026-12-17-15-5",
+      "date": "2026-12-17",
+      "venue_code": "15",
+      "venue_name": "丸亀",
+      "race_no": 5,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=5&jcd=15&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59373,
+      "has_race_detail_content": true,
+      "decision_technique": "まくり",
+      "weather": {
+        "wind_speed_m": 6,
+        "wave_height_cm": 6,
+        "water_temperature_c": 16,
+        "air_temperature_c": 15
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/15/races/05.html",
+        "data/raw/official/2026-12-17/15/races/05.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
+      "race_id": "2026-12-17-15-6",
+      "date": "2026-12-17",
+      "venue_code": "15",
+      "venue_name": "丸亀",
+      "race_no": 6,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=6&jcd=15&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59367,
+      "has_race_detail_content": true,
+      "decision_technique": "まくり",
+      "weather": {
+        "wind_speed_m": 6,
+        "wave_height_cm": 6,
+        "water_temperature_c": 16,
+        "air_temperature_c": 14
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/15/races/06.html",
+        "data/raw/official/2026-12-17/15/races/06.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
+      "race_id": "2026-12-17-15-7",
+      "date": "2026-12-17",
+      "venue_code": "15",
+      "venue_name": "丸亀",
+      "race_no": 7,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=7&jcd=15&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59374,
+      "has_race_detail_content": true,
+      "decision_technique": "まくり差し",
+      "weather": {
+        "wind_speed_m": 6,
+        "wave_height_cm": 6,
+        "water_temperature_c": 16,
+        "air_temperature_c": 14
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/15/races/07.html",
+        "data/raw/official/2026-12-17/15/races/07.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
+      "race_id": "2026-12-17-15-8",
+      "date": "2026-12-17",
+      "venue_code": "15",
+      "venue_name": "丸亀",
+      "race_no": 8,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=8&jcd=15&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59424,
+      "has_race_detail_content": true,
+      "decision_technique": "まくり",
+      "weather": {
+        "wind_speed_m": 5,
+        "wave_height_cm": 5,
+        "water_temperature_c": 16,
+        "air_temperature_c": 14
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/15/races/08.html",
+        "data/raw/official/2026-12-17/15/races/08.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
+      "race_id": "2026-12-17-15-9",
+      "date": "2026-12-17",
+      "venue_code": "15",
+      "venue_name": "丸亀",
+      "race_no": 9,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=9&jcd=15&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59351,
+      "has_race_detail_content": true,
+      "decision_technique": "逃げ",
+      "weather": {
+        "wind_speed_m": 6,
+        "wave_height_cm": 6,
+        "water_temperature_c": 16,
+        "air_temperature_c": 14
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/15/races/09.html",
+        "data/raw/official/2026-12-17/15/races/09.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
+      "race_id": "2026-12-17-15-10",
+      "date": "2026-12-17",
+      "venue_code": "15",
+      "venue_name": "丸亀",
+      "race_no": 10,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=10&jcd=15&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59373,
+      "has_race_detail_content": true,
+      "decision_technique": "逃げ",
+      "weather": {
+        "wind_speed_m": 6,
+        "wave_height_cm": 6,
+        "water_temperature_c": 16,
+        "air_temperature_c": 14
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/15/races/10.html",
+        "data/raw/official/2026-12-17/15/races/10.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
+      "race_id": "2026-12-17-15-11",
+      "date": "2026-12-17",
+      "venue_code": "15",
+      "venue_name": "丸亀",
+      "race_no": 11,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=11&jcd=15&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59356,
+      "has_race_detail_content": true,
+      "decision_technique": "逃げ",
+      "weather": {
+        "wind_speed_m": 6,
+        "wave_height_cm": 6,
+        "water_temperature_c": 16,
+        "air_temperature_c": 14
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/15/races/11.html",
+        "data/raw/official/2026-12-17/15/races/11.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
+      "race_id": "2026-12-17-15-12",
+      "date": "2026-12-17",
+      "venue_code": "15",
+      "venue_name": "丸亀",
+      "race_no": 12,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=12&jcd=15&hd=20261217",
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "html_bytes": 59367,
+      "has_race_detail_content": true,
+      "decision_technique": "逃げ",
+      "weather": {
+        "wind_speed_m": 6,
+        "wave_height_cm": 6,
+        "water_temperature_c": 16,
+        "air_temperature_c": 14
+      },
+      "sections": {
+        "has_payout_section": true,
+        "has_finish_section": false
+      },
+      "raw_files": [
+        "data/raw/official/2026-12-17/15/races/12.html",
+        "data/raw/official/2026-12-17/15/races/12.metadata.json"
+      ],
+      "parser_status": "initial_text_extraction",
+      "analysis_note": {
+        "decision": "未分析",
+        "skip_decision_required": true,
+        "budget_note": "生活費とは分けた予算内で楽しむ",
+        "disclaimer": "的中や利益を保証するものではありません"
+      }
+    },
+    {
       "race_id": "2026-12-17-17-1",
       "date": "2026-12-17",
       "venue_code": "17",
@@ -2255,7 +3575,7 @@
       "race_no": 1,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=1&jcd=17&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59166,
+      "html_bytes": 59003,
       "has_race_detail_content": true,
       "decision_technique": "まくり",
       "weather": {
@@ -2288,7 +3608,7 @@
       "race_no": 2,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=2&jcd=17&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59154,
+      "html_bytes": 58991,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -2321,7 +3641,7 @@
       "race_no": 3,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=3&jcd=17&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59174,
+      "html_bytes": 59011,
       "has_race_detail_content": true,
       "decision_technique": "まくり",
       "weather": {
@@ -2354,7 +3674,7 @@
       "race_no": 4,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=4&jcd=17&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59157,
+      "html_bytes": 58994,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -2387,7 +3707,7 @@
       "race_no": 5,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=5&jcd=17&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59176,
+      "html_bytes": 59013,
       "has_race_detail_content": true,
       "decision_technique": "まくり",
       "weather": {
@@ -2420,7 +3740,7 @@
       "race_no": 6,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=6&jcd=17&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59173,
+      "html_bytes": 59010,
       "has_race_detail_content": true,
       "decision_technique": "まくり",
       "weather": {
@@ -2453,7 +3773,7 @@
       "race_no": 7,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=7&jcd=17&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59164,
+      "html_bytes": 59001,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -2486,7 +3806,7 @@
       "race_no": 8,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=8&jcd=17&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59155,
+      "html_bytes": 58992,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -2519,7 +3839,7 @@
       "race_no": 9,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=9&jcd=17&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59157,
+      "html_bytes": 58994,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -2552,7 +3872,7 @@
       "race_no": 10,
       "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=10&jcd=17&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59165,
+      "html_bytes": 59002,
       "has_race_detail_content": true,
       "decision_technique": "抜き",
       "weather": {
@@ -2578,146 +3898,14 @@
       }
     },
     {
-      "race_id": "2026-12-17-18-1",
+      "race_id": "2026-12-17-17-11",
       "date": "2026-12-17",
-      "venue_code": "18",
-      "venue_name": "徳山",
-      "race_no": 1,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=1&jcd=18&hd=20261217",
+      "venue_code": "17",
+      "venue_name": "宮島",
+      "race_no": 11,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=11&jcd=17&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59303,
-      "has_race_detail_content": true,
-      "decision_technique": "逃げ",
-      "weather": {
-        "wind_speed_m": 4,
-        "wave_height_cm": 4,
-        "water_temperature_c": 16,
-        "air_temperature_c": 13
-      },
-      "sections": {
-        "has_payout_section": true,
-        "has_finish_section": false
-      },
-      "raw_files": [
-        "data/raw/official/2026-12-17/18/races/01.html",
-        "data/raw/official/2026-12-17/18/races/01.metadata.json"
-      ],
-      "parser_status": "initial_text_extraction",
-      "analysis_note": {
-        "decision": "未分析",
-        "skip_decision_required": true,
-        "budget_note": "生活費とは分けた予算内で楽しむ",
-        "disclaimer": "的中や利益を保証するものではありません"
-      }
-    },
-    {
-      "race_id": "2026-12-17-18-2",
-      "date": "2026-12-17",
-      "venue_code": "18",
-      "venue_name": "徳山",
-      "race_no": 2,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=2&jcd=18&hd=20261217",
-      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59317,
-      "has_race_detail_content": true,
-      "decision_technique": "まくり",
-      "weather": {
-        "wind_speed_m": 4,
-        "wave_height_cm": 4,
-        "water_temperature_c": 15,
-        "air_temperature_c": 13
-      },
-      "sections": {
-        "has_payout_section": true,
-        "has_finish_section": false
-      },
-      "raw_files": [
-        "data/raw/official/2026-12-17/18/races/02.html",
-        "data/raw/official/2026-12-17/18/races/02.metadata.json"
-      ],
-      "parser_status": "initial_text_extraction",
-      "analysis_note": {
-        "decision": "未分析",
-        "skip_decision_required": true,
-        "budget_note": "生活費とは分けた予算内で楽しむ",
-        "disclaimer": "的中や利益を保証するものではありません"
-      }
-    },
-    {
-      "race_id": "2026-12-17-18-3",
-      "date": "2026-12-17",
-      "venue_code": "18",
-      "venue_name": "徳山",
-      "race_no": 3,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=3&jcd=18&hd=20261217",
-      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59303,
-      "has_race_detail_content": true,
-      "decision_technique": "逃げ",
-      "weather": {
-        "wind_speed_m": 4,
-        "wave_height_cm": 4,
-        "water_temperature_c": 15,
-        "air_temperature_c": 13
-      },
-      "sections": {
-        "has_payout_section": true,
-        "has_finish_section": false
-      },
-      "raw_files": [
-        "data/raw/official/2026-12-17/18/races/03.html",
-        "data/raw/official/2026-12-17/18/races/03.metadata.json"
-      ],
-      "parser_status": "initial_text_extraction",
-      "analysis_note": {
-        "decision": "未分析",
-        "skip_decision_required": true,
-        "budget_note": "生活費とは分けた予算内で楽しむ",
-        "disclaimer": "的中や利益を保証するものではありません"
-      }
-    },
-    {
-      "race_id": "2026-12-17-18-4",
-      "date": "2026-12-17",
-      "venue_code": "18",
-      "venue_name": "徳山",
-      "race_no": 4,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=4&jcd=18&hd=20261217",
-      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59304,
-      "has_race_detail_content": true,
-      "decision_technique": "逃げ",
-      "weather": {
-        "wind_speed_m": 5,
-        "wave_height_cm": 5,
-        "water_temperature_c": 16,
-        "air_temperature_c": 13
-      },
-      "sections": {
-        "has_payout_section": true,
-        "has_finish_section": false
-      },
-      "raw_files": [
-        "data/raw/official/2026-12-17/18/races/04.html",
-        "data/raw/official/2026-12-17/18/races/04.metadata.json"
-      ],
-      "parser_status": "initial_text_extraction",
-      "analysis_note": {
-        "decision": "未分析",
-        "skip_decision_required": true,
-        "budget_note": "生活費とは分けた予算内で楽しむ",
-        "disclaimer": "的中や利益を保証するものではありません"
-      }
-    },
-    {
-      "race_id": "2026-12-17-18-5",
-      "date": "2026-12-17",
-      "venue_code": "18",
-      "venue_name": "徳山",
-      "race_no": 5,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=5&jcd=18&hd=20261217",
-      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59306,
+      "html_bytes": 58997,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
@@ -2731,8 +3919,8 @@
         "has_finish_section": false
       },
       "raw_files": [
-        "data/raw/official/2026-12-17/18/races/05.html",
-        "data/raw/official/2026-12-17/18/races/05.metadata.json"
+        "data/raw/official/2026-12-17/17/races/11.html",
+        "data/raw/official/2026-12-17/17/races/11.metadata.json"
       ],
       "parser_status": "initial_text_extraction",
       "analysis_note": {
@@ -2743,491 +3931,29 @@
       }
     },
     {
-      "race_id": "2026-12-17-18-6",
+      "race_id": "2026-12-17-17-12",
       "date": "2026-12-17",
-      "venue_code": "18",
-      "venue_name": "徳山",
-      "race_no": 6,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=6&jcd=18&hd=20261217",
-      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59300,
-      "has_race_detail_content": true,
-      "decision_technique": "逃げ",
-      "weather": {
-        "wind_speed_m": 5,
-        "wave_height_cm": 5,
-        "water_temperature_c": 15,
-        "air_temperature_c": 13
-      },
-      "sections": {
-        "has_payout_section": true,
-        "has_finish_section": false
-      },
-      "raw_files": [
-        "data/raw/official/2026-12-17/18/races/06.html",
-        "data/raw/official/2026-12-17/18/races/06.metadata.json"
-      ],
-      "parser_status": "initial_text_extraction",
-      "analysis_note": {
-        "decision": "未分析",
-        "skip_decision_required": true,
-        "budget_note": "生活費とは分けた予算内で楽しむ",
-        "disclaimer": "的中や利益を保証するものではありません"
-      }
-    },
-    {
-      "race_id": "2026-12-17-18-7",
-      "date": "2026-12-17",
-      "venue_code": "18",
-      "venue_name": "徳山",
-      "race_no": 7,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=7&jcd=18&hd=20261217",
-      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59300,
-      "has_race_detail_content": true,
-      "decision_technique": "逃げ",
-      "weather": {
-        "wind_speed_m": 5,
-        "wave_height_cm": 5,
-        "water_temperature_c": 15,
-        "air_temperature_c": 13
-      },
-      "sections": {
-        "has_payout_section": true,
-        "has_finish_section": false
-      },
-      "raw_files": [
-        "data/raw/official/2026-12-17/18/races/07.html",
-        "data/raw/official/2026-12-17/18/races/07.metadata.json"
-      ],
-      "parser_status": "initial_text_extraction",
-      "analysis_note": {
-        "decision": "未分析",
-        "skip_decision_required": true,
-        "budget_note": "生活費とは分けた予算内で楽しむ",
-        "disclaimer": "的中や利益を保証するものではありません"
-      }
-    },
-    {
-      "race_id": "2026-12-17-18-8",
-      "date": "2026-12-17",
-      "venue_code": "18",
-      "venue_name": "徳山",
-      "race_no": 8,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=8&jcd=18&hd=20261217",
-      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59489,
-      "has_race_detail_content": true,
-      "decision_technique": "恵まれ",
-      "weather": {
-        "wind_speed_m": 4,
-        "wave_height_cm": 4,
-        "water_temperature_c": 15,
-        "air_temperature_c": 13
-      },
-      "sections": {
-        "has_payout_section": true,
-        "has_finish_section": false
-      },
-      "raw_files": [
-        "data/raw/official/2026-12-17/18/races/08.html",
-        "data/raw/official/2026-12-17/18/races/08.metadata.json"
-      ],
-      "parser_status": "initial_text_extraction",
-      "analysis_note": {
-        "decision": "未分析",
-        "skip_decision_required": true,
-        "budget_note": "生活費とは分けた予算内で楽しむ",
-        "disclaimer": "的中や利益を保証するものではありません"
-      }
-    },
-    {
-      "race_id": "2026-12-17-18-9",
-      "date": "2026-12-17",
-      "venue_code": "18",
-      "venue_name": "徳山",
-      "race_no": 9,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=9&jcd=18&hd=20261217",
-      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59362,
-      "has_race_detail_content": true,
-      "decision_technique": "逃げ",
-      "weather": {
-        "wind_speed_m": 5,
-        "wave_height_cm": 5,
-        "water_temperature_c": 16,
-        "air_temperature_c": 13
-      },
-      "sections": {
-        "has_payout_section": true,
-        "has_finish_section": false
-      },
-      "raw_files": [
-        "data/raw/official/2026-12-17/18/races/09.html",
-        "data/raw/official/2026-12-17/18/races/09.metadata.json"
-      ],
-      "parser_status": "initial_text_extraction",
-      "analysis_note": {
-        "decision": "未分析",
-        "skip_decision_required": true,
-        "budget_note": "生活費とは分けた予算内で楽しむ",
-        "disclaimer": "的中や利益を保証するものではありません"
-      }
-    },
-    {
-      "race_id": "2026-12-17-18-10",
-      "date": "2026-12-17",
-      "venue_code": "18",
-      "venue_name": "徳山",
-      "race_no": 10,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=10&jcd=18&hd=20261217",
-      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59361,
-      "has_race_detail_content": true,
-      "decision_technique": "抜き",
-      "weather": {
-        "wind_speed_m": 5,
-        "wave_height_cm": 5,
-        "water_temperature_c": 15,
-        "air_temperature_c": 12
-      },
-      "sections": {
-        "has_payout_section": true,
-        "has_finish_section": false
-      },
-      "raw_files": [
-        "data/raw/official/2026-12-17/18/races/10.html",
-        "data/raw/official/2026-12-17/18/races/10.metadata.json"
-      ],
-      "parser_status": "initial_text_extraction",
-      "analysis_note": {
-        "decision": "未分析",
-        "skip_decision_required": true,
-        "budget_note": "生活費とは分けた予算内で楽しむ",
-        "disclaimer": "的中や利益を保証するものではありません"
-      }
-    },
-    {
-      "race_id": "2026-12-17-18-11",
-      "date": "2026-12-17",
-      "venue_code": "18",
-      "venue_name": "徳山",
-      "race_no": 11,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=11&jcd=18&hd=20261217",
-      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59365,
-      "has_race_detail_content": true,
-      "decision_technique": "逃げ",
-      "weather": {
-        "wind_speed_m": 5,
-        "wave_height_cm": 5,
-        "water_temperature_c": 16,
-        "air_temperature_c": 12
-      },
-      "sections": {
-        "has_payout_section": true,
-        "has_finish_section": false
-      },
-      "raw_files": [
-        "data/raw/official/2026-12-17/18/races/11.html",
-        "data/raw/official/2026-12-17/18/races/11.metadata.json"
-      ],
-      "parser_status": "initial_text_extraction",
-      "analysis_note": {
-        "decision": "未分析",
-        "skip_decision_required": true,
-        "budget_note": "生活費とは分けた予算内で楽しむ",
-        "disclaimer": "的中や利益を保証するものではありません"
-      }
-    },
-    {
-      "race_id": "2026-12-17-18-12",
-      "date": "2026-12-17",
-      "venue_code": "18",
-      "venue_name": "徳山",
+      "venue_code": "17",
+      "venue_name": "宮島",
       "race_no": 12,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=12&jcd=18&hd=20261217",
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=12&jcd=17&hd=20261217",
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59373,
+      "html_bytes": 58999,
       "has_race_detail_content": true,
       "decision_technique": "逃げ",
       "weather": {
-        "wind_speed_m": 5,
-        "wave_height_cm": 5,
-        "water_temperature_c": 16,
-        "air_temperature_c": 12
+        "wind_speed_m": 2,
+        "wave_height_cm": 2,
+        "water_temperature_c": 15,
+        "air_temperature_c": 13
       },
       "sections": {
         "has_payout_section": true,
         "has_finish_section": false
       },
       "raw_files": [
-        "data/raw/official/2026-12-17/18/races/12.html",
-        "data/raw/official/2026-12-17/18/races/12.metadata.json"
-      ],
-      "parser_status": "initial_text_extraction",
-      "analysis_note": {
-        "decision": "未分析",
-        "skip_decision_required": true,
-        "budget_note": "生活費とは分けた予算内で楽しむ",
-        "disclaimer": "的中や利益を保証するものではありません"
-      }
-    },
-    {
-      "race_id": "2026-12-17-22-1",
-      "date": "2026-12-17",
-      "venue_code": "22",
-      "venue_name": "福岡",
-      "race_no": 1,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=1&jcd=22&hd=20261217",
-      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59192,
-      "has_race_detail_content": true,
-      "decision_technique": "差し",
-      "weather": {
-        "wind_speed_m": 5,
-        "wave_height_cm": 5,
-        "water_temperature_c": 17,
-        "air_temperature_c": 12
-      },
-      "sections": {
-        "has_payout_section": true,
-        "has_finish_section": false
-      },
-      "raw_files": [
-        "data/raw/official/2026-12-17/22/races/01.html",
-        "data/raw/official/2026-12-17/22/races/01.metadata.json"
-      ],
-      "parser_status": "initial_text_extraction",
-      "analysis_note": {
-        "decision": "未分析",
-        "skip_decision_required": true,
-        "budget_note": "生活費とは分けた予算内で楽しむ",
-        "disclaimer": "的中や利益を保証するものではありません"
-      }
-    },
-    {
-      "race_id": "2026-12-17-22-2",
-      "date": "2026-12-17",
-      "venue_code": "22",
-      "venue_name": "福岡",
-      "race_no": 2,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=2&jcd=22&hd=20261217",
-      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59194,
-      "has_race_detail_content": true,
-      "decision_technique": "差し",
-      "weather": {
-        "wind_speed_m": 5,
-        "wave_height_cm": 5,
-        "water_temperature_c": 17,
-        "air_temperature_c": 12
-      },
-      "sections": {
-        "has_payout_section": true,
-        "has_finish_section": false
-      },
-      "raw_files": [
-        "data/raw/official/2026-12-17/22/races/02.html",
-        "data/raw/official/2026-12-17/22/races/02.metadata.json"
-      ],
-      "parser_status": "initial_text_extraction",
-      "analysis_note": {
-        "decision": "未分析",
-        "skip_decision_required": true,
-        "budget_note": "生活費とは分けた予算内で楽しむ",
-        "disclaimer": "的中や利益を保証するものではありません"
-      }
-    },
-    {
-      "race_id": "2026-12-17-22-3",
-      "date": "2026-12-17",
-      "venue_code": "22",
-      "venue_name": "福岡",
-      "race_no": 3,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=3&jcd=22&hd=20261217",
-      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59203,
-      "has_race_detail_content": true,
-      "decision_technique": "まくり",
-      "weather": {
-        "wind_speed_m": 5,
-        "wave_height_cm": 5,
-        "water_temperature_c": 17,
-        "air_temperature_c": 12
-      },
-      "sections": {
-        "has_payout_section": true,
-        "has_finish_section": false
-      },
-      "raw_files": [
-        "data/raw/official/2026-12-17/22/races/03.html",
-        "data/raw/official/2026-12-17/22/races/03.metadata.json"
-      ],
-      "parser_status": "initial_text_extraction",
-      "analysis_note": {
-        "decision": "未分析",
-        "skip_decision_required": true,
-        "budget_note": "生活費とは分けた予算内で楽しむ",
-        "disclaimer": "的中や利益を保証するものではありません"
-      }
-    },
-    {
-      "race_id": "2026-12-17-22-4",
-      "date": "2026-12-17",
-      "venue_code": "22",
-      "venue_name": "福岡",
-      "race_no": 4,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=4&jcd=22&hd=20261217",
-      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59192,
-      "has_race_detail_content": true,
-      "decision_technique": "逃げ",
-      "weather": {
-        "wind_speed_m": 5,
-        "wave_height_cm": 5,
-        "water_temperature_c": 17,
-        "air_temperature_c": 12
-      },
-      "sections": {
-        "has_payout_section": true,
-        "has_finish_section": false
-      },
-      "raw_files": [
-        "data/raw/official/2026-12-17/22/races/04.html",
-        "data/raw/official/2026-12-17/22/races/04.metadata.json"
-      ],
-      "parser_status": "initial_text_extraction",
-      "analysis_note": {
-        "decision": "未分析",
-        "skip_decision_required": true,
-        "budget_note": "生活費とは分けた予算内で楽しむ",
-        "disclaimer": "的中や利益を保証するものではありません"
-      }
-    },
-    {
-      "race_id": "2026-12-17-22-5",
-      "date": "2026-12-17",
-      "venue_code": "22",
-      "venue_name": "福岡",
-      "race_no": 5,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=5&jcd=22&hd=20261217",
-      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59190,
-      "has_race_detail_content": true,
-      "decision_technique": "逃げ",
-      "weather": {
-        "wind_speed_m": 4,
-        "wave_height_cm": 4,
-        "water_temperature_c": 17,
-        "air_temperature_c": 12
-      },
-      "sections": {
-        "has_payout_section": true,
-        "has_finish_section": false
-      },
-      "raw_files": [
-        "data/raw/official/2026-12-17/22/races/05.html",
-        "data/raw/official/2026-12-17/22/races/05.metadata.json"
-      ],
-      "parser_status": "initial_text_extraction",
-      "analysis_note": {
-        "decision": "未分析",
-        "skip_decision_required": true,
-        "budget_note": "生活費とは分けた予算内で楽しむ",
-        "disclaimer": "的中や利益を保証するものではありません"
-      }
-    },
-    {
-      "race_id": "2026-12-17-22-6",
-      "date": "2026-12-17",
-      "venue_code": "22",
-      "venue_name": "福岡",
-      "race_no": 6,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=6&jcd=22&hd=20261217",
-      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59213,
-      "has_race_detail_content": true,
-      "decision_technique": "まくり",
-      "weather": {
-        "wind_speed_m": 5,
-        "wave_height_cm": 5,
-        "water_temperature_c": 17,
-        "air_temperature_c": 12
-      },
-      "sections": {
-        "has_payout_section": true,
-        "has_finish_section": false
-      },
-      "raw_files": [
-        "data/raw/official/2026-12-17/22/races/06.html",
-        "data/raw/official/2026-12-17/22/races/06.metadata.json"
-      ],
-      "parser_status": "initial_text_extraction",
-      "analysis_note": {
-        "decision": "未分析",
-        "skip_decision_required": true,
-        "budget_note": "生活費とは分けた予算内で楽しむ",
-        "disclaimer": "的中や利益を保証するものではありません"
-      }
-    },
-    {
-      "race_id": "2026-12-17-22-7",
-      "date": "2026-12-17",
-      "venue_code": "22",
-      "venue_name": "福岡",
-      "race_no": 7,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=7&jcd=22&hd=20261217",
-      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59321,
-      "has_race_detail_content": true,
-      "decision_technique": "恵まれ",
-      "weather": {
-        "wind_speed_m": 5,
-        "wave_height_cm": 5,
-        "water_temperature_c": 17,
-        "air_temperature_c": 12
-      },
-      "sections": {
-        "has_payout_section": true,
-        "has_finish_section": false
-      },
-      "raw_files": [
-        "data/raw/official/2026-12-17/22/races/07.html",
-        "data/raw/official/2026-12-17/22/races/07.metadata.json"
-      ],
-      "parser_status": "initial_text_extraction",
-      "analysis_note": {
-        "decision": "未分析",
-        "skip_decision_required": true,
-        "budget_note": "生活費とは分けた予算内で楽しむ",
-        "disclaimer": "的中や利益を保証するものではありません"
-      }
-    },
-    {
-      "race_id": "2026-12-17-22-8",
-      "date": "2026-12-17",
-      "venue_code": "22",
-      "venue_name": "福岡",
-      "race_no": 8,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=8&jcd=22&hd=20261217",
-      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "html_bytes": 59190,
-      "has_race_detail_content": true,
-      "decision_technique": "逃げ",
-      "weather": {
-        "wind_speed_m": 5,
-        "wave_height_cm": 5,
-        "water_temperature_c": 17,
-        "air_temperature_c": 12
-      },
-      "sections": {
-        "has_payout_section": true,
-        "has_finish_section": false
-      },
-      "raw_files": [
-        "data/raw/official/2026-12-17/22/races/08.html",
-        "data/raw/official/2026-12-17/22/races/08.metadata.json"
+        "data/raw/official/2026-12-17/17/races/12.html",
+        "data/raw/official/2026-12-17/17/races/12.metadata.json"
       ],
       "parser_status": "initial_text_extraction",
       "analysis_note": {
