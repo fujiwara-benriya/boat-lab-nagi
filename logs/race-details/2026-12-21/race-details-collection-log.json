@@ -4,15 +4,267 @@
     "2026-12-21"
   ],
   "max_races": 120,
-  "targets": 72,
+  "targets": 144,
   "counts": {
-    "saved": 72,
+    "saved": 120,
     "skipped_existing": 0,
     "dry_run": 0,
     "http_error": 0,
     "error": 0
   },
   "results": [
+    {
+      "date": "2026-12-21",
+      "venue_code": "01",
+      "venue_name": "桐生",
+      "race_id": "2026-12-21-01-1",
+      "race_no": 1,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=1&jcd=01&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 58909,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/01/races/01.html",
+        "data/raw/official/2026-12-21/01/races/01.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:00:57.043Z",
+      "finished_at": "2026-12-21T15:00:57.550Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "01",
+      "venue_name": "桐生",
+      "race_id": "2026-12-21-01-2",
+      "race_no": 2,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=2&jcd=01&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 58919,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/01/races/02.html",
+        "data/raw/official/2026-12-21/01/races/02.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:00:59.355Z",
+      "finished_at": "2026-12-21T15:00:59.648Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "01",
+      "venue_name": "桐生",
+      "race_id": "2026-12-21-01-3",
+      "race_no": 3,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=3&jcd=01&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 58932,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/01/races/03.html",
+        "data/raw/official/2026-12-21/01/races/03.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:01:01.450Z",
+      "finished_at": "2026-12-21T15:01:01.667Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "01",
+      "venue_name": "桐生",
+      "race_id": "2026-12-21-01-4",
+      "race_no": 4,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=4&jcd=01&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 58914,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/01/races/04.html",
+        "data/raw/official/2026-12-21/01/races/04.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:01:03.469Z",
+      "finished_at": "2026-12-21T15:01:03.732Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "01",
+      "venue_name": "桐生",
+      "race_id": "2026-12-21-01-5",
+      "race_no": 5,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=5&jcd=01&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 58935,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/01/races/05.html",
+        "data/raw/official/2026-12-21/01/races/05.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:01:05.534Z",
+      "finished_at": "2026-12-21T15:01:05.781Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "01",
+      "venue_name": "桐生",
+      "race_id": "2026-12-21-01-6",
+      "race_no": 6,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=6&jcd=01&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 58909,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/01/races/06.html",
+        "data/raw/official/2026-12-21/01/races/06.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:01:07.584Z",
+      "finished_at": "2026-12-21T15:01:07.814Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "01",
+      "venue_name": "桐生",
+      "race_id": "2026-12-21-01-7",
+      "race_no": 7,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=7&jcd=01&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 58915,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/01/races/07.html",
+        "data/raw/official/2026-12-21/01/races/07.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:01:09.616Z",
+      "finished_at": "2026-12-21T15:01:09.829Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "01",
+      "venue_name": "桐生",
+      "race_id": "2026-12-21-01-8",
+      "race_no": 8,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=8&jcd=01&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 58940,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/01/races/08.html",
+        "data/raw/official/2026-12-21/01/races/08.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:01:11.631Z",
+      "finished_at": "2026-12-21T15:01:11.836Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "01",
+      "venue_name": "桐生",
+      "race_id": "2026-12-21-01-9",
+      "race_no": 9,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=9&jcd=01&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 58911,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/01/races/09.html",
+        "data/raw/official/2026-12-21/01/races/09.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:01:13.638Z",
+      "finished_at": "2026-12-21T15:01:13.874Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "01",
+      "venue_name": "桐生",
+      "race_id": "2026-12-21-01-10",
+      "race_no": 10,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=10&jcd=01&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 58939,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/01/races/10.html",
+        "data/raw/official/2026-12-21/01/races/10.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:01:15.677Z",
+      "finished_at": "2026-12-21T15:01:15.998Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "01",
+      "venue_name": "桐生",
+      "race_id": "2026-12-21-01-11",
+      "race_no": 11,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=11&jcd=01&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 58924,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/01/races/11.html",
+        "data/raw/official/2026-12-21/01/races/11.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:01:17.800Z",
+      "finished_at": "2026-12-21T15:01:18.057Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "01",
+      "venue_name": "桐生",
+      "race_id": "2026-12-21-01-12",
+      "race_no": 12,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=12&jcd=01&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 58926,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/01/races/12.html",
+        "data/raw/official/2026-12-21/01/races/12.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:01:19.858Z",
+      "finished_at": "2026-12-21T15:01:20.096Z",
+      "error": null
+    },
     {
       "date": "2026-12-21",
       "venue_code": "02",
@@ -23,15 +275,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59113,
+      "bytes": 59149,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/02/races/01.html",
         "data/raw/official/2026-12-21/02/races/01.metadata.json"
       ],
-      "started_at": "2026-12-21T05:27:10.878Z",
-      "finished_at": "2026-12-21T05:27:11.295Z",
+      "started_at": "2026-12-21T15:01:21.897Z",
+      "finished_at": "2026-12-21T15:01:22.187Z",
       "error": null
     },
     {
@@ -44,15 +296,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59104,
+      "bytes": 59141,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/02/races/02.html",
         "data/raw/official/2026-12-21/02/races/02.metadata.json"
       ],
-      "started_at": "2026-12-21T05:27:13.099Z",
-      "finished_at": "2026-12-21T05:27:13.245Z",
+      "started_at": "2026-12-21T15:01:23.988Z",
+      "finished_at": "2026-12-21T15:01:24.251Z",
       "error": null
     },
     {
@@ -65,15 +317,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59103,
+      "bytes": 59139,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/02/races/03.html",
         "data/raw/official/2026-12-21/02/races/03.metadata.json"
       ],
-      "started_at": "2026-12-21T05:27:15.048Z",
-      "finished_at": "2026-12-21T05:27:15.223Z",
+      "started_at": "2026-12-21T15:01:26.052Z",
+      "finished_at": "2026-12-21T15:01:26.256Z",
       "error": null
     },
     {
@@ -86,15 +338,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59098,
+      "bytes": 59134,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/02/races/04.html",
         "data/raw/official/2026-12-21/02/races/04.metadata.json"
       ],
-      "started_at": "2026-12-21T05:27:17.026Z",
-      "finished_at": "2026-12-21T05:27:17.258Z",
+      "started_at": "2026-12-21T15:01:28.057Z",
+      "finished_at": "2026-12-21T15:01:28.308Z",
       "error": null
     },
     {
@@ -107,15 +359,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59089,
+      "bytes": 59125,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/02/races/05.html",
         "data/raw/official/2026-12-21/02/races/05.metadata.json"
       ],
-      "started_at": "2026-12-21T05:27:19.060Z",
-      "finished_at": "2026-12-21T05:27:19.264Z",
+      "started_at": "2026-12-21T15:01:30.110Z",
+      "finished_at": "2026-12-21T15:01:30.343Z",
       "error": null
     },
     {
@@ -128,15 +380,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59112,
+      "bytes": 59148,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/02/races/06.html",
         "data/raw/official/2026-12-21/02/races/06.metadata.json"
       ],
-      "started_at": "2026-12-21T05:27:21.067Z",
-      "finished_at": "2026-12-21T05:27:21.287Z",
+      "started_at": "2026-12-21T15:01:32.145Z",
+      "finished_at": "2026-12-21T15:01:32.391Z",
       "error": null
     },
     {
@@ -149,15 +401,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59093,
+      "bytes": 59129,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/02/races/07.html",
         "data/raw/official/2026-12-21/02/races/07.metadata.json"
       ],
-      "started_at": "2026-12-21T05:27:23.089Z",
-      "finished_at": "2026-12-21T05:27:23.295Z",
+      "started_at": "2026-12-21T15:01:34.194Z",
+      "finished_at": "2026-12-21T15:01:34.453Z",
       "error": null
     },
     {
@@ -170,15 +422,99 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59097,
+      "bytes": 59133,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/02/races/08.html",
         "data/raw/official/2026-12-21/02/races/08.metadata.json"
       ],
-      "started_at": "2026-12-21T05:27:25.097Z",
-      "finished_at": "2026-12-21T05:27:25.283Z",
+      "started_at": "2026-12-21T15:01:36.256Z",
+      "finished_at": "2026-12-21T15:01:36.463Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "02",
+      "venue_name": "戸田",
+      "race_id": "2026-12-21-02-9",
+      "race_no": 9,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=9&jcd=02&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 59125,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/02/races/09.html",
+        "data/raw/official/2026-12-21/02/races/09.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:01:38.265Z",
+      "finished_at": "2026-12-21T15:01:38.505Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "02",
+      "venue_name": "戸田",
+      "race_id": "2026-12-21-02-10",
+      "race_no": 10,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=10&jcd=02&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 59136,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/02/races/10.html",
+        "data/raw/official/2026-12-21/02/races/10.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:01:40.307Z",
+      "finished_at": "2026-12-21T15:01:40.551Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "02",
+      "venue_name": "戸田",
+      "race_id": "2026-12-21-02-11",
+      "race_no": 11,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=11&jcd=02&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 59130,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/02/races/11.html",
+        "data/raw/official/2026-12-21/02/races/11.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:01:42.352Z",
+      "finished_at": "2026-12-21T15:01:42.597Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "02",
+      "venue_name": "戸田",
+      "race_id": "2026-12-21-02-12",
+      "race_no": 12,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=12&jcd=02&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 59135,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/02/races/12.html",
+        "data/raw/official/2026-12-21/02/races/12.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:01:44.399Z",
+      "finished_at": "2026-12-21T15:01:44.646Z",
       "error": null
     },
     {
@@ -191,15 +527,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59252,
+      "bytes": 59288,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/06/races/01.html",
         "data/raw/official/2026-12-21/06/races/01.metadata.json"
       ],
-      "started_at": "2026-12-21T05:27:27.085Z",
-      "finished_at": "2026-12-21T05:27:27.279Z",
+      "started_at": "2026-12-21T15:01:46.448Z",
+      "finished_at": "2026-12-21T15:01:46.728Z",
       "error": null
     },
     {
@@ -212,15 +548,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59128,
+      "bytes": 59164,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/06/races/02.html",
         "data/raw/official/2026-12-21/06/races/02.metadata.json"
       ],
-      "started_at": "2026-12-21T05:27:29.080Z",
-      "finished_at": "2026-12-21T05:27:29.230Z",
+      "started_at": "2026-12-21T15:01:48.530Z",
+      "finished_at": "2026-12-21T15:01:48.796Z",
       "error": null
     },
     {
@@ -233,15 +569,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59124,
+      "bytes": 59160,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/06/races/03.html",
         "data/raw/official/2026-12-21/06/races/03.metadata.json"
       ],
-      "started_at": "2026-12-21T05:27:31.032Z",
-      "finished_at": "2026-12-21T05:27:31.220Z",
+      "started_at": "2026-12-21T15:01:50.599Z",
+      "finished_at": "2026-12-21T15:01:50.838Z",
       "error": null
     },
     {
@@ -254,15 +590,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59130,
+      "bytes": 59166,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/06/races/04.html",
         "data/raw/official/2026-12-21/06/races/04.metadata.json"
       ],
-      "started_at": "2026-12-21T05:27:33.022Z",
-      "finished_at": "2026-12-21T05:27:33.220Z",
+      "started_at": "2026-12-21T15:01:52.640Z",
+      "finished_at": "2026-12-21T15:01:52.929Z",
       "error": null
     },
     {
@@ -275,15 +611,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59252,
+      "bytes": 59288,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/06/races/05.html",
         "data/raw/official/2026-12-21/06/races/05.metadata.json"
       ],
-      "started_at": "2026-12-21T05:27:35.024Z",
-      "finished_at": "2026-12-21T05:27:35.197Z",
+      "started_at": "2026-12-21T15:01:54.732Z",
+      "finished_at": "2026-12-21T15:01:55.067Z",
       "error": null
     },
     {
@@ -296,15 +632,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59126,
+      "bytes": 59162,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/06/races/06.html",
         "data/raw/official/2026-12-21/06/races/06.metadata.json"
       ],
-      "started_at": "2026-12-21T05:27:36.999Z",
-      "finished_at": "2026-12-21T05:27:37.203Z",
+      "started_at": "2026-12-21T15:01:56.869Z",
+      "finished_at": "2026-12-21T15:01:57.154Z",
       "error": null
     },
     {
@@ -317,15 +653,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59124,
+      "bytes": 59160,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/06/races/07.html",
         "data/raw/official/2026-12-21/06/races/07.metadata.json"
       ],
-      "started_at": "2026-12-21T05:27:39.005Z",
-      "finished_at": "2026-12-21T05:27:39.231Z",
+      "started_at": "2026-12-21T15:01:58.958Z",
+      "finished_at": "2026-12-21T15:01:59.293Z",
       "error": null
     },
     {
@@ -338,15 +674,351 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59127,
+      "bytes": 59163,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/06/races/08.html",
         "data/raw/official/2026-12-21/06/races/08.metadata.json"
       ],
-      "started_at": "2026-12-21T05:27:41.033Z",
-      "finished_at": "2026-12-21T05:27:41.210Z",
+      "started_at": "2026-12-21T15:02:01.096Z",
+      "finished_at": "2026-12-21T15:02:01.493Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "06",
+      "venue_name": "浜名湖",
+      "race_id": "2026-12-21-06-9",
+      "race_no": 9,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=9&jcd=06&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 59186,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/06/races/09.html",
+        "data/raw/official/2026-12-21/06/races/09.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:02:03.294Z",
+      "finished_at": "2026-12-21T15:02:03.539Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "06",
+      "venue_name": "浜名湖",
+      "race_id": "2026-12-21-06-10",
+      "race_no": 10,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=10&jcd=06&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 59192,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/06/races/10.html",
+        "data/raw/official/2026-12-21/06/races/10.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:02:05.342Z",
+      "finished_at": "2026-12-21T15:02:05.583Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "06",
+      "venue_name": "浜名湖",
+      "race_id": "2026-12-21-06-11",
+      "race_no": 11,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=11&jcd=06&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 59170,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/06/races/11.html",
+        "data/raw/official/2026-12-21/06/races/11.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:02:07.385Z",
+      "finished_at": "2026-12-21T15:02:07.642Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "06",
+      "venue_name": "浜名湖",
+      "race_id": "2026-12-21-06-12",
+      "race_no": 12,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=12&jcd=06&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 59167,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/06/races/12.html",
+        "data/raw/official/2026-12-21/06/races/12.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:02:09.444Z",
+      "finished_at": "2026-12-21T15:02:09.733Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "07",
+      "venue_name": "蒲郡",
+      "race_id": "2026-12-21-07-1",
+      "race_no": 1,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=1&jcd=07&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 59259,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/07/races/01.html",
+        "data/raw/official/2026-12-21/07/races/01.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:02:11.535Z",
+      "finished_at": "2026-12-21T15:02:11.790Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "07",
+      "venue_name": "蒲郡",
+      "race_id": "2026-12-21-07-2",
+      "race_no": 2,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=2&jcd=07&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 59275,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/07/races/02.html",
+        "data/raw/official/2026-12-21/07/races/02.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:02:13.591Z",
+      "finished_at": "2026-12-21T15:02:13.913Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "07",
+      "venue_name": "蒲郡",
+      "race_id": "2026-12-21-07-3",
+      "race_no": 3,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=3&jcd=07&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 59261,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/07/races/03.html",
+        "data/raw/official/2026-12-21/07/races/03.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:02:15.714Z",
+      "finished_at": "2026-12-21T15:02:15.940Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "07",
+      "venue_name": "蒲郡",
+      "race_id": "2026-12-21-07-4",
+      "race_no": 4,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=4&jcd=07&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 59258,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/07/races/04.html",
+        "data/raw/official/2026-12-21/07/races/04.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:02:17.740Z",
+      "finished_at": "2026-12-21T15:02:18.004Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "07",
+      "venue_name": "蒲郡",
+      "race_id": "2026-12-21-07-5",
+      "race_no": 5,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=5&jcd=07&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 58121,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/07/races/05.html",
+        "data/raw/official/2026-12-21/07/races/05.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:02:19.805Z",
+      "finished_at": "2026-12-21T15:02:20.044Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "07",
+      "venue_name": "蒲郡",
+      "race_id": "2026-12-21-07-6",
+      "race_no": 6,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=6&jcd=07&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 59280,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/07/races/06.html",
+        "data/raw/official/2026-12-21/07/races/06.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:02:21.846Z",
+      "finished_at": "2026-12-21T15:02:22.183Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "07",
+      "venue_name": "蒲郡",
+      "race_id": "2026-12-21-07-7",
+      "race_no": 7,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=7&jcd=07&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 59319,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/07/races/07.html",
+        "data/raw/official/2026-12-21/07/races/07.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:02:23.985Z",
+      "finished_at": "2026-12-21T15:02:24.337Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "07",
+      "venue_name": "蒲郡",
+      "race_id": "2026-12-21-07-8",
+      "race_no": 8,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=8&jcd=07&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 59266,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/07/races/08.html",
+        "data/raw/official/2026-12-21/07/races/08.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:02:26.139Z",
+      "finished_at": "2026-12-21T15:02:26.379Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "07",
+      "venue_name": "蒲郡",
+      "race_id": "2026-12-21-07-9",
+      "race_no": 9,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=9&jcd=07&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 59269,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/07/races/09.html",
+        "data/raw/official/2026-12-21/07/races/09.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:02:28.181Z",
+      "finished_at": "2026-12-21T15:02:28.553Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "07",
+      "venue_name": "蒲郡",
+      "race_id": "2026-12-21-07-10",
+      "race_no": 10,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=10&jcd=07&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 59272,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/07/races/10.html",
+        "data/raw/official/2026-12-21/07/races/10.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:02:30.356Z",
+      "finished_at": "2026-12-21T15:02:30.624Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "07",
+      "venue_name": "蒲郡",
+      "race_id": "2026-12-21-07-11",
+      "race_no": 11,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=11&jcd=07&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 58108,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/07/races/11.html",
+        "data/raw/official/2026-12-21/07/races/11.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:02:32.426Z",
+      "finished_at": "2026-12-21T15:02:32.654Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "07",
+      "venue_name": "蒲郡",
+      "race_id": "2026-12-21-07-12",
+      "race_no": 12,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=12&jcd=07&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 59264,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/07/races/12.html",
+        "data/raw/official/2026-12-21/07/races/12.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:02:34.455Z",
+      "finished_at": "2026-12-21T15:02:34.691Z",
       "error": null
     },
     {
@@ -359,15 +1031,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59222,
+      "bytes": 59258,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/09/races/01.html",
         "data/raw/official/2026-12-21/09/races/01.metadata.json"
       ],
-      "started_at": "2026-12-21T05:27:43.012Z",
-      "finished_at": "2026-12-21T05:27:43.195Z",
+      "started_at": "2026-12-21T15:02:36.492Z",
+      "finished_at": "2026-12-21T15:02:36.743Z",
       "error": null
     },
     {
@@ -380,15 +1052,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59239,
+      "bytes": 59275,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/09/races/02.html",
         "data/raw/official/2026-12-21/09/races/02.metadata.json"
       ],
-      "started_at": "2026-12-21T05:27:44.997Z",
-      "finished_at": "2026-12-21T05:27:45.152Z",
+      "started_at": "2026-12-21T15:02:38.545Z",
+      "finished_at": "2026-12-21T15:02:38.825Z",
       "error": null
     },
     {
@@ -401,15 +1073,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59226,
+      "bytes": 59262,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/09/races/03.html",
         "data/raw/official/2026-12-21/09/races/03.metadata.json"
       ],
-      "started_at": "2026-12-21T05:27:46.952Z",
-      "finished_at": "2026-12-21T05:27:47.177Z",
+      "started_at": "2026-12-21T15:02:40.628Z",
+      "finished_at": "2026-12-21T15:02:40.871Z",
       "error": null
     },
     {
@@ -422,15 +1094,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59231,
+      "bytes": 59267,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/09/races/04.html",
         "data/raw/official/2026-12-21/09/races/04.metadata.json"
       ],
-      "started_at": "2026-12-21T05:27:48.978Z",
-      "finished_at": "2026-12-21T05:27:49.148Z",
+      "started_at": "2026-12-21T15:02:42.673Z",
+      "finished_at": "2026-12-21T15:02:42.919Z",
       "error": null
     },
     {
@@ -443,15 +1115,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59231,
+      "bytes": 59267,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/09/races/05.html",
         "data/raw/official/2026-12-21/09/races/05.metadata.json"
       ],
-      "started_at": "2026-12-21T05:27:50.949Z",
-      "finished_at": "2026-12-21T05:27:51.176Z",
+      "started_at": "2026-12-21T15:02:44.721Z",
+      "finished_at": "2026-12-21T15:02:44.967Z",
       "error": null
     },
     {
@@ -464,15 +1136,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59218,
+      "bytes": 59254,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/09/races/06.html",
         "data/raw/official/2026-12-21/09/races/06.metadata.json"
       ],
-      "started_at": "2026-12-21T05:27:52.977Z",
-      "finished_at": "2026-12-21T05:27:53.125Z",
+      "started_at": "2026-12-21T15:02:46.769Z",
+      "finished_at": "2026-12-21T15:02:46.987Z",
       "error": null
     },
     {
@@ -485,15 +1157,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59219,
+      "bytes": 59255,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/09/races/07.html",
         "data/raw/official/2026-12-21/09/races/07.metadata.json"
       ],
-      "started_at": "2026-12-21T05:27:54.927Z",
-      "finished_at": "2026-12-21T05:27:55.126Z",
+      "started_at": "2026-12-21T15:02:48.790Z",
+      "finished_at": "2026-12-21T15:02:49.121Z",
       "error": null
     },
     {
@@ -506,15 +1178,99 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59221,
+      "bytes": 59257,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/09/races/08.html",
         "data/raw/official/2026-12-21/09/races/08.metadata.json"
       ],
-      "started_at": "2026-12-21T05:27:56.928Z",
-      "finished_at": "2026-12-21T05:27:57.071Z",
+      "started_at": "2026-12-21T15:02:50.923Z",
+      "finished_at": "2026-12-21T15:02:51.249Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "09",
+      "venue_name": "津",
+      "race_id": "2026-12-21-09-9",
+      "race_no": 9,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=9&jcd=09&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 59255,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/09/races/09.html",
+        "data/raw/official/2026-12-21/09/races/09.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:02:53.052Z",
+      "finished_at": "2026-12-21T15:02:53.316Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "09",
+      "venue_name": "津",
+      "race_id": "2026-12-21-09-10",
+      "race_no": 10,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=10&jcd=09&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 59292,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/09/races/10.html",
+        "data/raw/official/2026-12-21/09/races/10.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:02:55.118Z",
+      "finished_at": "2026-12-21T15:02:55.333Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "09",
+      "venue_name": "津",
+      "race_id": "2026-12-21-09-11",
+      "race_no": 11,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=11&jcd=09&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 59261,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/09/races/11.html",
+        "data/raw/official/2026-12-21/09/races/11.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:02:57.135Z",
+      "finished_at": "2026-12-21T15:02:57.395Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "09",
+      "venue_name": "津",
+      "race_id": "2026-12-21-09-12",
+      "race_no": 12,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=12&jcd=09&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 59261,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/09/races/12.html",
+        "data/raw/official/2026-12-21/09/races/12.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:02:59.198Z",
+      "finished_at": "2026-12-21T15:02:59.442Z",
       "error": null
     },
     {
@@ -527,15 +1283,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59092,
+      "bytes": 59128,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/11/races/01.html",
         "data/raw/official/2026-12-21/11/races/01.metadata.json"
       ],
-      "started_at": "2026-12-21T05:27:58.873Z",
-      "finished_at": "2026-12-21T05:27:59.060Z",
+      "started_at": "2026-12-21T15:03:01.244Z",
+      "finished_at": "2026-12-21T15:03:01.522Z",
       "error": null
     },
     {
@@ -548,15 +1304,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59093,
+      "bytes": 59129,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/11/races/02.html",
         "data/raw/official/2026-12-21/11/races/02.metadata.json"
       ],
-      "started_at": "2026-12-21T05:28:00.861Z",
-      "finished_at": "2026-12-21T05:28:01.054Z",
+      "started_at": "2026-12-21T15:03:03.324Z",
+      "finished_at": "2026-12-21T15:03:03.573Z",
       "error": null
     },
     {
@@ -569,15 +1325,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59071,
+      "bytes": 59107,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/11/races/03.html",
         "data/raw/official/2026-12-21/11/races/03.metadata.json"
       ],
-      "started_at": "2026-12-21T05:28:02.856Z",
-      "finished_at": "2026-12-21T05:28:03.042Z",
+      "started_at": "2026-12-21T15:03:05.376Z",
+      "finished_at": "2026-12-21T15:03:05.619Z",
       "error": null
     },
     {
@@ -590,15 +1346,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59085,
+      "bytes": 59121,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/11/races/04.html",
         "data/raw/official/2026-12-21/11/races/04.metadata.json"
       ],
-      "started_at": "2026-12-21T05:28:04.843Z",
-      "finished_at": "2026-12-21T05:28:05.030Z",
+      "started_at": "2026-12-21T15:03:07.421Z",
+      "finished_at": "2026-12-21T15:03:07.660Z",
       "error": null
     },
     {
@@ -611,15 +1367,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59065,
+      "bytes": 59101,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/11/races/05.html",
         "data/raw/official/2026-12-21/11/races/05.metadata.json"
       ],
-      "started_at": "2026-12-21T05:28:06.832Z",
-      "finished_at": "2026-12-21T05:28:07.013Z",
+      "started_at": "2026-12-21T15:03:09.462Z",
+      "finished_at": "2026-12-21T15:03:09.692Z",
       "error": null
     },
     {
@@ -632,15 +1388,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59088,
+      "bytes": 59124,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/11/races/06.html",
         "data/raw/official/2026-12-21/11/races/06.metadata.json"
       ],
-      "started_at": "2026-12-21T05:28:08.815Z",
-      "finished_at": "2026-12-21T05:28:08.997Z",
+      "started_at": "2026-12-21T15:03:11.495Z",
+      "finished_at": "2026-12-21T15:03:11.838Z",
       "error": null
     },
     {
@@ -653,15 +1409,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59068,
+      "bytes": 59104,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/11/races/07.html",
         "data/raw/official/2026-12-21/11/races/07.metadata.json"
       ],
-      "started_at": "2026-12-21T05:28:10.799Z",
-      "finished_at": "2026-12-21T05:28:10.982Z",
+      "started_at": "2026-12-21T15:03:13.641Z",
+      "finished_at": "2026-12-21T15:03:13.911Z",
       "error": null
     },
     {
@@ -674,15 +1430,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59064,
+      "bytes": 59100,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/11/races/08.html",
         "data/raw/official/2026-12-21/11/races/08.metadata.json"
       ],
-      "started_at": "2026-12-21T05:28:12.785Z",
-      "finished_at": "2026-12-21T05:28:12.973Z",
+      "started_at": "2026-12-21T15:03:15.713Z",
+      "finished_at": "2026-12-21T15:03:15.927Z",
       "error": null
     },
     {
@@ -695,15 +1451,78 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59068,
+      "bytes": 59104,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/11/races/09.html",
         "data/raw/official/2026-12-21/11/races/09.metadata.json"
       ],
-      "started_at": "2026-12-21T05:28:14.775Z",
-      "finished_at": "2026-12-21T05:28:14.963Z",
+      "started_at": "2026-12-21T15:03:17.728Z",
+      "finished_at": "2026-12-21T15:03:17.979Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "11",
+      "venue_name": "びわこ",
+      "race_id": "2026-12-21-11-10",
+      "race_no": 10,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=10&jcd=11&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 59113,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/11/races/10.html",
+        "data/raw/official/2026-12-21/11/races/10.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:03:19.781Z",
+      "finished_at": "2026-12-21T15:03:19.987Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "11",
+      "venue_name": "びわこ",
+      "race_id": "2026-12-21-11-11",
+      "race_no": 11,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=11&jcd=11&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 57963,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/11/races/11.html",
+        "data/raw/official/2026-12-21/11/races/11.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:03:21.789Z",
+      "finished_at": "2026-12-21T15:03:21.992Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "11",
+      "venue_name": "びわこ",
+      "race_id": "2026-12-21-11-12",
+      "race_no": 12,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=12&jcd=11&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 59110,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/11/races/12.html",
+        "data/raw/official/2026-12-21/11/races/12.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:03:23.794Z",
+      "finished_at": "2026-12-21T15:03:24.053Z",
       "error": null
     },
     {
@@ -716,15 +1535,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59360,
+      "bytes": 59337,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/13/races/01.html",
         "data/raw/official/2026-12-21/13/races/01.metadata.json"
       ],
-      "started_at": "2026-12-21T05:28:16.765Z",
-      "finished_at": "2026-12-21T05:28:16.930Z",
+      "started_at": "2026-12-21T15:03:25.855Z",
+      "finished_at": "2026-12-21T15:03:26.149Z",
       "error": null
     },
     {
@@ -737,15 +1556,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59354,
+      "bytes": 59331,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/13/races/02.html",
         "data/raw/official/2026-12-21/13/races/02.metadata.json"
       ],
-      "started_at": "2026-12-21T05:28:18.732Z",
-      "finished_at": "2026-12-21T05:28:18.892Z",
+      "started_at": "2026-12-21T15:03:27.952Z",
+      "finished_at": "2026-12-21T15:03:28.252Z",
       "error": null
     },
     {
@@ -758,15 +1577,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59354,
+      "bytes": 59331,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/13/races/03.html",
         "data/raw/official/2026-12-21/13/races/03.metadata.json"
       ],
-      "started_at": "2026-12-21T05:28:20.695Z",
-      "finished_at": "2026-12-21T05:28:20.840Z",
+      "started_at": "2026-12-21T15:03:30.055Z",
+      "finished_at": "2026-12-21T15:03:30.301Z",
       "error": null
     },
     {
@@ -779,15 +1598,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59363,
+      "bytes": 59340,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/13/races/04.html",
         "data/raw/official/2026-12-21/13/races/04.metadata.json"
       ],
-      "started_at": "2026-12-21T05:28:22.642Z",
-      "finished_at": "2026-12-21T05:28:22.822Z",
+      "started_at": "2026-12-21T15:03:32.103Z",
+      "finished_at": "2026-12-21T15:03:32.340Z",
       "error": null
     },
     {
@@ -800,15 +1619,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59357,
+      "bytes": 59334,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/13/races/05.html",
         "data/raw/official/2026-12-21/13/races/05.metadata.json"
       ],
-      "started_at": "2026-12-21T05:28:24.624Z",
-      "finished_at": "2026-12-21T05:28:24.770Z",
+      "started_at": "2026-12-21T15:03:34.143Z",
+      "finished_at": "2026-12-21T15:03:34.381Z",
       "error": null
     },
     {
@@ -821,15 +1640,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59361,
+      "bytes": 59338,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/13/races/06.html",
         "data/raw/official/2026-12-21/13/races/06.metadata.json"
       ],
-      "started_at": "2026-12-21T05:28:26.572Z",
-      "finished_at": "2026-12-21T05:28:26.726Z",
+      "started_at": "2026-12-21T15:03:36.182Z",
+      "finished_at": "2026-12-21T15:03:36.383Z",
       "error": null
     },
     {
@@ -842,15 +1661,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59364,
+      "bytes": 59341,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/13/races/07.html",
         "data/raw/official/2026-12-21/13/races/07.metadata.json"
       ],
-      "started_at": "2026-12-21T05:28:28.528Z",
-      "finished_at": "2026-12-21T05:28:28.677Z",
+      "started_at": "2026-12-21T15:03:38.185Z",
+      "finished_at": "2026-12-21T15:03:38.441Z",
       "error": null
     },
     {
@@ -863,15 +1682,99 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59355,
+      "bytes": 59332,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/13/races/08.html",
         "data/raw/official/2026-12-21/13/races/08.metadata.json"
       ],
-      "started_at": "2026-12-21T05:28:30.479Z",
-      "finished_at": "2026-12-21T05:28:30.635Z",
+      "started_at": "2026-12-21T15:03:40.243Z",
+      "finished_at": "2026-12-21T15:03:40.455Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "13",
+      "venue_name": "尼崎",
+      "race_id": "2026-12-21-13-9",
+      "race_no": 9,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=9&jcd=13&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 59336,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/13/races/09.html",
+        "data/raw/official/2026-12-21/13/races/09.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:03:42.258Z",
+      "finished_at": "2026-12-21T15:03:42.471Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "13",
+      "venue_name": "尼崎",
+      "race_id": "2026-12-21-13-10",
+      "race_no": 10,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=10&jcd=13&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 59344,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/13/races/10.html",
+        "data/raw/official/2026-12-21/13/races/10.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:03:44.273Z",
+      "finished_at": "2026-12-21T15:03:44.503Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "13",
+      "venue_name": "尼崎",
+      "race_id": "2026-12-21-13-11",
+      "race_no": 11,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=11&jcd=13&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 59360,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/13/races/11.html",
+        "data/raw/official/2026-12-21/13/races/11.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:03:46.305Z",
+      "finished_at": "2026-12-21T15:03:46.538Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "13",
+      "venue_name": "尼崎",
+      "race_id": "2026-12-21-13-12",
+      "race_no": 12,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=12&jcd=13&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 59354,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/13/races/12.html",
+        "data/raw/official/2026-12-21/13/races/12.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:03:48.340Z",
+      "finished_at": "2026-12-21T15:03:48.589Z",
       "error": null
     },
     {
@@ -884,15 +1787,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59298,
+      "bytes": 59334,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/16/races/01.html",
         "data/raw/official/2026-12-21/16/races/01.metadata.json"
       ],
-      "started_at": "2026-12-21T05:28:32.437Z",
-      "finished_at": "2026-12-21T05:28:32.588Z",
+      "started_at": "2026-12-21T15:03:50.391Z",
+      "finished_at": "2026-12-21T15:03:50.647Z",
       "error": null
     },
     {
@@ -905,15 +1808,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59204,
+      "bytes": 59240,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/16/races/02.html",
         "data/raw/official/2026-12-21/16/races/02.metadata.json"
       ],
-      "started_at": "2026-12-21T05:28:34.390Z",
-      "finished_at": "2026-12-21T05:28:34.567Z",
+      "started_at": "2026-12-21T15:03:52.449Z",
+      "finished_at": "2026-12-21T15:03:52.660Z",
       "error": null
     },
     {
@@ -926,15 +1829,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59174,
+      "bytes": 59210,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/16/races/03.html",
         "data/raw/official/2026-12-21/16/races/03.metadata.json"
       ],
-      "started_at": "2026-12-21T05:28:36.367Z",
-      "finished_at": "2026-12-21T05:28:36.520Z",
+      "started_at": "2026-12-21T15:03:54.463Z",
+      "finished_at": "2026-12-21T15:03:54.687Z",
       "error": null
     },
     {
@@ -947,15 +1850,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59179,
+      "bytes": 59215,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/16/races/04.html",
         "data/raw/official/2026-12-21/16/races/04.metadata.json"
       ],
-      "started_at": "2026-12-21T05:28:38.322Z",
-      "finished_at": "2026-12-21T05:28:38.503Z",
+      "started_at": "2026-12-21T15:03:56.490Z",
+      "finished_at": "2026-12-21T15:03:56.730Z",
       "error": null
     },
     {
@@ -968,15 +1871,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59178,
+      "bytes": 59214,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/16/races/05.html",
         "data/raw/official/2026-12-21/16/races/05.metadata.json"
       ],
-      "started_at": "2026-12-21T05:28:40.305Z",
-      "finished_at": "2026-12-21T05:28:40.485Z",
+      "started_at": "2026-12-21T15:03:58.534Z",
+      "finished_at": "2026-12-21T15:03:58.775Z",
       "error": null
     },
     {
@@ -989,15 +1892,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59176,
+      "bytes": 59212,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/16/races/06.html",
         "data/raw/official/2026-12-21/16/races/06.metadata.json"
       ],
-      "started_at": "2026-12-21T05:28:42.285Z",
-      "finished_at": "2026-12-21T05:28:42.599Z",
+      "started_at": "2026-12-21T15:04:00.578Z",
+      "finished_at": "2026-12-21T15:04:00.820Z",
       "error": null
     },
     {
@@ -1010,15 +1913,15 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59201,
+      "bytes": 59237,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/16/races/07.html",
         "data/raw/official/2026-12-21/16/races/07.metadata.json"
       ],
-      "started_at": "2026-12-21T05:28:44.400Z",
-      "finished_at": "2026-12-21T05:28:44.681Z",
+      "started_at": "2026-12-21T15:04:02.623Z",
+      "finished_at": "2026-12-21T15:04:02.898Z",
       "error": null
     },
     {
@@ -1031,45 +1934,87 @@
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 46309,
+      "bytes": 59219,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
         "data/raw/official/2026-12-21/16/races/08.html",
         "data/raw/official/2026-12-21/16/races/08.metadata.json"
       ],
-      "started_at": "2026-12-21T05:28:46.482Z",
-      "finished_at": "2026-12-21T05:28:46.659Z",
+      "started_at": "2026-12-21T15:04:04.700Z",
+      "finished_at": "2026-12-21T15:04:04.929Z",
       "error": null
     },
     {
       "date": "2026-12-21",
-      "venue_code": "21",
-      "venue_name": "芦屋",
-      "race_id": "2026-12-21-21-1",
-      "race_no": 1,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=1&jcd=21&hd=20261221",
+      "venue_code": "16",
+      "venue_name": "児島",
+      "race_id": "2026-12-21-16-9",
+      "race_no": 9,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=9&jcd=16&hd=20261221",
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59239,
+      "bytes": 58055,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
-        "data/raw/official/2026-12-21/21/races/01.html",
-        "data/raw/official/2026-12-21/21/races/01.metadata.json"
+        "data/raw/official/2026-12-21/16/races/09.html",
+        "data/raw/official/2026-12-21/16/races/09.metadata.json"
       ],
-      "started_at": "2026-12-21T05:28:48.461Z",
-      "finished_at": "2026-12-21T05:28:48.610Z",
+      "started_at": "2026-12-21T15:04:06.731Z",
+      "finished_at": "2026-12-21T15:04:06.933Z",
       "error": null
     },
     {
       "date": "2026-12-21",
-      "venue_code": "21",
-      "venue_name": "芦屋",
-      "race_id": "2026-12-21-21-2",
-      "race_no": 2,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=2&jcd=21&hd=20261221",
+      "venue_code": "16",
+      "venue_name": "児島",
+      "race_id": "2026-12-21-16-10",
+      "race_no": 10,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=10&jcd=16&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 59228,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/16/races/10.html",
+        "data/raw/official/2026-12-21/16/races/10.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:04:08.734Z",
+      "finished_at": "2026-12-21T15:04:09.085Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "16",
+      "venue_name": "児島",
+      "race_id": "2026-12-21-16-11",
+      "race_no": 11,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=11&jcd=16&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 59220,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/16/races/11.html",
+        "data/raw/official/2026-12-21/16/races/11.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:04:10.886Z",
+      "finished_at": "2026-12-21T15:04:11.156Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "16",
+      "venue_name": "児島",
+      "race_id": "2026-12-21-16-12",
+      "race_no": 12,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=12&jcd=16&hd=20261221",
       "live": true,
       "status": "saved",
       "http_status": 200,
@@ -1077,455 +2022,518 @@
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
-        "data/raw/official/2026-12-21/21/races/02.html",
-        "data/raw/official/2026-12-21/21/races/02.metadata.json"
+        "data/raw/official/2026-12-21/16/races/12.html",
+        "data/raw/official/2026-12-21/16/races/12.metadata.json"
       ],
-      "started_at": "2026-12-21T05:28:50.411Z",
-      "finished_at": "2026-12-21T05:28:50.578Z",
+      "started_at": "2026-12-21T15:04:12.957Z",
+      "finished_at": "2026-12-21T15:04:13.213Z",
       "error": null
     },
     {
       "date": "2026-12-21",
-      "venue_code": "21",
-      "venue_name": "芦屋",
-      "race_id": "2026-12-21-21-3",
-      "race_no": 3,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=3&jcd=21&hd=20261221",
-      "live": true,
-      "status": "saved",
-      "http_status": 200,
-      "bytes": 59217,
-      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "has_race_detail_content": true,
-      "saved_files": [
-        "data/raw/official/2026-12-21/21/races/03.html",
-        "data/raw/official/2026-12-21/21/races/03.metadata.json"
-      ],
-      "started_at": "2026-12-21T05:28:52.379Z",
-      "finished_at": "2026-12-21T05:28:52.529Z",
-      "error": null
-    },
-    {
-      "date": "2026-12-21",
-      "venue_code": "21",
-      "venue_name": "芦屋",
-      "race_id": "2026-12-21-21-4",
-      "race_no": 4,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=4&jcd=21&hd=20261221",
-      "live": true,
-      "status": "saved",
-      "http_status": 200,
-      "bytes": 59276,
-      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "has_race_detail_content": true,
-      "saved_files": [
-        "data/raw/official/2026-12-21/21/races/04.html",
-        "data/raw/official/2026-12-21/21/races/04.metadata.json"
-      ],
-      "started_at": "2026-12-21T05:28:54.330Z",
-      "finished_at": "2026-12-21T05:28:54.484Z",
-      "error": null
-    },
-    {
-      "date": "2026-12-21",
-      "venue_code": "21",
-      "venue_name": "芦屋",
-      "race_id": "2026-12-21-21-5",
-      "race_no": 5,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=5&jcd=21&hd=20261221",
-      "live": true,
-      "status": "saved",
-      "http_status": 200,
-      "bytes": 59225,
-      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "has_race_detail_content": true,
-      "saved_files": [
-        "data/raw/official/2026-12-21/21/races/05.html",
-        "data/raw/official/2026-12-21/21/races/05.metadata.json"
-      ],
-      "started_at": "2026-12-21T05:28:56.284Z",
-      "finished_at": "2026-12-21T05:28:56.488Z",
-      "error": null
-    },
-    {
-      "date": "2026-12-21",
-      "venue_code": "21",
-      "venue_name": "芦屋",
-      "race_id": "2026-12-21-21-6",
-      "race_no": 6,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=6&jcd=21&hd=20261221",
-      "live": true,
-      "status": "saved",
-      "http_status": 200,
-      "bytes": 59218,
-      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "has_race_detail_content": true,
-      "saved_files": [
-        "data/raw/official/2026-12-21/21/races/06.html",
-        "data/raw/official/2026-12-21/21/races/06.metadata.json"
-      ],
-      "started_at": "2026-12-21T05:28:58.289Z",
-      "finished_at": "2026-12-21T05:28:58.496Z",
-      "error": null
-    },
-    {
-      "date": "2026-12-21",
-      "venue_code": "21",
-      "venue_name": "芦屋",
-      "race_id": "2026-12-21-21-7",
-      "race_no": 7,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=7&jcd=21&hd=20261221",
-      "live": true,
-      "status": "saved",
-      "http_status": 200,
-      "bytes": 59286,
-      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "has_race_detail_content": true,
-      "saved_files": [
-        "data/raw/official/2026-12-21/21/races/07.html",
-        "data/raw/official/2026-12-21/21/races/07.metadata.json"
-      ],
-      "started_at": "2026-12-21T05:29:00.298Z",
-      "finished_at": "2026-12-21T05:29:00.482Z",
-      "error": null
-    },
-    {
-      "date": "2026-12-21",
-      "venue_code": "21",
-      "venue_name": "芦屋",
-      "race_id": "2026-12-21-21-8",
-      "race_no": 8,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=8&jcd=21&hd=20261221",
-      "live": true,
-      "status": "saved",
-      "http_status": 200,
-      "bytes": 59233,
-      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "has_race_detail_content": true,
-      "saved_files": [
-        "data/raw/official/2026-12-21/21/races/08.html",
-        "data/raw/official/2026-12-21/21/races/08.metadata.json"
-      ],
-      "started_at": "2026-12-21T05:29:02.283Z",
-      "finished_at": "2026-12-21T05:29:02.443Z",
-      "error": null
-    },
-    {
-      "date": "2026-12-21",
-      "venue_code": "21",
-      "venue_name": "芦屋",
-      "race_id": "2026-12-21-21-9",
-      "race_no": 9,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=9&jcd=21&hd=20261221",
-      "live": true,
-      "status": "saved",
-      "http_status": 200,
-      "bytes": 59214,
-      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "has_race_detail_content": true,
-      "saved_files": [
-        "data/raw/official/2026-12-21/21/races/09.html",
-        "data/raw/official/2026-12-21/21/races/09.metadata.json"
-      ],
-      "started_at": "2026-12-21T05:29:04.245Z",
-      "finished_at": "2026-12-21T05:29:04.396Z",
-      "error": null
-    },
-    {
-      "date": "2026-12-21",
-      "venue_code": "21",
-      "venue_name": "芦屋",
-      "race_id": "2026-12-21-21-10",
-      "race_no": 10,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=10&jcd=21&hd=20261221",
-      "live": true,
-      "status": "saved",
-      "http_status": 200,
-      "bytes": 59218,
-      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "has_race_detail_content": true,
-      "saved_files": [
-        "data/raw/official/2026-12-21/21/races/10.html",
-        "data/raw/official/2026-12-21/21/races/10.metadata.json"
-      ],
-      "started_at": "2026-12-21T05:29:06.199Z",
-      "finished_at": "2026-12-21T05:29:06.369Z",
-      "error": null
-    },
-    {
-      "date": "2026-12-21",
-      "venue_code": "21",
-      "venue_name": "芦屋",
-      "race_id": "2026-12-21-21-11",
-      "race_no": 11,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=11&jcd=21&hd=20261221",
-      "live": true,
-      "status": "saved",
-      "http_status": 200,
-      "bytes": 59224,
-      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-      "has_race_detail_content": true,
-      "saved_files": [
-        "data/raw/official/2026-12-21/21/races/11.html",
-        "data/raw/official/2026-12-21/21/races/11.metadata.json"
-      ],
-      "started_at": "2026-12-21T05:29:08.171Z",
-      "finished_at": "2026-12-21T05:29:08.340Z",
-      "error": null
-    },
-    {
-      "date": "2026-12-21",
-      "venue_code": "23",
-      "venue_name": "唐津",
-      "race_id": "2026-12-21-23-1",
+      "venue_code": "19",
+      "venue_name": "下関",
+      "race_id": "2026-12-21-19-1",
       "race_no": 1,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=1&jcd=23&hd=20261221",
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=1&jcd=19&hd=20261221",
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59016,
+      "bytes": 59247,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
-        "data/raw/official/2026-12-21/23/races/01.html",
-        "data/raw/official/2026-12-21/23/races/01.metadata.json"
+        "data/raw/official/2026-12-21/19/races/01.html",
+        "data/raw/official/2026-12-21/19/races/01.metadata.json"
       ],
-      "started_at": "2026-12-21T05:29:10.142Z",
-      "finished_at": "2026-12-21T05:29:10.393Z",
+      "started_at": "2026-12-21T15:04:15.015Z",
+      "finished_at": "2026-12-21T15:04:15.279Z",
       "error": null
     },
     {
       "date": "2026-12-21",
-      "venue_code": "23",
-      "venue_name": "唐津",
-      "race_id": "2026-12-21-23-2",
+      "venue_code": "19",
+      "venue_name": "下関",
+      "race_id": "2026-12-21-19-2",
       "race_no": 2,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=2&jcd=23&hd=20261221",
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=2&jcd=19&hd=20261221",
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59033,
+      "bytes": 59241,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
-        "data/raw/official/2026-12-21/23/races/02.html",
-        "data/raw/official/2026-12-21/23/races/02.metadata.json"
+        "data/raw/official/2026-12-21/19/races/02.html",
+        "data/raw/official/2026-12-21/19/races/02.metadata.json"
       ],
-      "started_at": "2026-12-21T05:29:12.195Z",
-      "finished_at": "2026-12-21T05:29:12.342Z",
+      "started_at": "2026-12-21T15:04:17.080Z",
+      "finished_at": "2026-12-21T15:04:17.386Z",
       "error": null
     },
     {
       "date": "2026-12-21",
-      "venue_code": "23",
-      "venue_name": "唐津",
-      "race_id": "2026-12-21-23-3",
+      "venue_code": "19",
+      "venue_name": "下関",
+      "race_id": "2026-12-21-19-3",
       "race_no": 3,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=3&jcd=23&hd=20261221",
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=3&jcd=19&hd=20261221",
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59014,
+      "bytes": 59258,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
-        "data/raw/official/2026-12-21/23/races/03.html",
-        "data/raw/official/2026-12-21/23/races/03.metadata.json"
+        "data/raw/official/2026-12-21/19/races/03.html",
+        "data/raw/official/2026-12-21/19/races/03.metadata.json"
       ],
-      "started_at": "2026-12-21T05:29:14.146Z",
-      "finished_at": "2026-12-21T05:29:14.298Z",
+      "started_at": "2026-12-21T15:04:19.188Z",
+      "finished_at": "2026-12-21T15:04:19.499Z",
       "error": null
     },
     {
       "date": "2026-12-21",
-      "venue_code": "23",
-      "venue_name": "唐津",
-      "race_id": "2026-12-21-23-4",
+      "venue_code": "19",
+      "venue_name": "下関",
+      "race_id": "2026-12-21-19-4",
       "race_no": 4,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=4&jcd=23&hd=20261221",
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=4&jcd=19&hd=20261221",
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59016,
+      "bytes": 59368,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
-        "data/raw/official/2026-12-21/23/races/04.html",
-        "data/raw/official/2026-12-21/23/races/04.metadata.json"
+        "data/raw/official/2026-12-21/19/races/04.html",
+        "data/raw/official/2026-12-21/19/races/04.metadata.json"
       ],
-      "started_at": "2026-12-21T05:29:16.100Z",
-      "finished_at": "2026-12-21T05:29:16.270Z",
+      "started_at": "2026-12-21T15:04:21.301Z",
+      "finished_at": "2026-12-21T15:04:21.649Z",
       "error": null
     },
     {
       "date": "2026-12-21",
-      "venue_code": "23",
-      "venue_name": "唐津",
-      "race_id": "2026-12-21-23-5",
+      "venue_code": "19",
+      "venue_name": "下関",
+      "race_id": "2026-12-21-19-5",
       "race_no": 5,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=5&jcd=23&hd=20261221",
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=5&jcd=19&hd=20261221",
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59019,
+      "bytes": 59253,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
-        "data/raw/official/2026-12-21/23/races/05.html",
-        "data/raw/official/2026-12-21/23/races/05.metadata.json"
+        "data/raw/official/2026-12-21/19/races/05.html",
+        "data/raw/official/2026-12-21/19/races/05.metadata.json"
       ],
-      "started_at": "2026-12-21T05:29:18.073Z",
-      "finished_at": "2026-12-21T05:29:18.261Z",
+      "started_at": "2026-12-21T15:04:23.452Z",
+      "finished_at": "2026-12-21T15:04:23.715Z",
       "error": null
     },
     {
       "date": "2026-12-21",
-      "venue_code": "23",
-      "venue_name": "唐津",
-      "race_id": "2026-12-21-23-6",
+      "venue_code": "19",
+      "venue_name": "下関",
+      "race_id": "2026-12-21-19-6",
       "race_no": 6,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=6&jcd=23&hd=20261221",
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=6&jcd=19&hd=20261221",
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59023,
+      "bytes": 59242,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
-        "data/raw/official/2026-12-21/23/races/06.html",
-        "data/raw/official/2026-12-21/23/races/06.metadata.json"
+        "data/raw/official/2026-12-21/19/races/06.html",
+        "data/raw/official/2026-12-21/19/races/06.metadata.json"
       ],
-      "started_at": "2026-12-21T05:29:20.063Z",
-      "finished_at": "2026-12-21T05:29:20.212Z",
+      "started_at": "2026-12-21T15:04:25.517Z",
+      "finished_at": "2026-12-21T15:04:25.743Z",
       "error": null
     },
     {
       "date": "2026-12-21",
-      "venue_code": "23",
-      "venue_name": "唐津",
-      "race_id": "2026-12-21-23-7",
+      "venue_code": "19",
+      "venue_name": "下関",
+      "race_id": "2026-12-21-19-7",
       "race_no": 7,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=7&jcd=23&hd=20261221",
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=7&jcd=19&hd=20261221",
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59014,
+      "bytes": 59242,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
-        "data/raw/official/2026-12-21/23/races/07.html",
-        "data/raw/official/2026-12-21/23/races/07.metadata.json"
+        "data/raw/official/2026-12-21/19/races/07.html",
+        "data/raw/official/2026-12-21/19/races/07.metadata.json"
       ],
-      "started_at": "2026-12-21T05:29:22.014Z",
-      "finished_at": "2026-12-21T05:29:22.198Z",
+      "started_at": "2026-12-21T15:04:27.544Z",
+      "finished_at": "2026-12-21T15:04:27.794Z",
       "error": null
     },
     {
       "date": "2026-12-21",
-      "venue_code": "23",
-      "venue_name": "唐津",
-      "race_id": "2026-12-21-23-8",
+      "venue_code": "19",
+      "venue_name": "下関",
+      "race_id": "2026-12-21-19-8",
       "race_no": 8,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=8&jcd=23&hd=20261221",
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=8&jcd=19&hd=20261221",
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59014,
+      "bytes": 59266,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
-        "data/raw/official/2026-12-21/23/races/08.html",
-        "data/raw/official/2026-12-21/23/races/08.metadata.json"
+        "data/raw/official/2026-12-21/19/races/08.html",
+        "data/raw/official/2026-12-21/19/races/08.metadata.json"
       ],
-      "started_at": "2026-12-21T05:29:24.000Z",
-      "finished_at": "2026-12-21T05:29:24.264Z",
+      "started_at": "2026-12-21T15:04:29.596Z",
+      "finished_at": "2026-12-21T15:04:29.855Z",
       "error": null
     },
     {
       "date": "2026-12-21",
-      "venue_code": "23",
-      "venue_name": "唐津",
-      "race_id": "2026-12-21-23-9",
+      "venue_code": "19",
+      "venue_name": "下関",
+      "race_id": "2026-12-21-19-9",
       "race_no": 9,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=9&jcd=23&hd=20261221",
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=9&jcd=19&hd=20261221",
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59012,
+      "bytes": 59244,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
-        "data/raw/official/2026-12-21/23/races/09.html",
-        "data/raw/official/2026-12-21/23/races/09.metadata.json"
+        "data/raw/official/2026-12-21/19/races/09.html",
+        "data/raw/official/2026-12-21/19/races/09.metadata.json"
       ],
-      "started_at": "2026-12-21T05:29:26.066Z",
-      "finished_at": "2026-12-21T05:29:26.231Z",
+      "started_at": "2026-12-21T15:04:31.657Z",
+      "finished_at": "2026-12-21T15:04:32.004Z",
       "error": null
     },
     {
       "date": "2026-12-21",
-      "venue_code": "23",
-      "venue_name": "唐津",
-      "race_id": "2026-12-21-23-10",
+      "venue_code": "19",
+      "venue_name": "下関",
+      "race_id": "2026-12-21-19-10",
       "race_no": 10,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=10&jcd=23&hd=20261221",
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=10&jcd=19&hd=20261221",
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59022,
+      "bytes": 59245,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
-        "data/raw/official/2026-12-21/23/races/10.html",
-        "data/raw/official/2026-12-21/23/races/10.metadata.json"
+        "data/raw/official/2026-12-21/19/races/10.html",
+        "data/raw/official/2026-12-21/19/races/10.metadata.json"
       ],
-      "started_at": "2026-12-21T05:29:28.033Z",
-      "finished_at": "2026-12-21T05:29:28.217Z",
+      "started_at": "2026-12-21T15:04:33.806Z",
+      "finished_at": "2026-12-21T15:04:34.078Z",
       "error": null
     },
     {
       "date": "2026-12-21",
-      "venue_code": "23",
-      "venue_name": "唐津",
-      "race_id": "2026-12-21-23-11",
+      "venue_code": "19",
+      "venue_name": "下関",
+      "race_id": "2026-12-21-19-11",
       "race_no": 11,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=11&jcd=23&hd=20261221",
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=11&jcd=19&hd=20261221",
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59017,
+      "bytes": 59245,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
-        "data/raw/official/2026-12-21/23/races/11.html",
-        "data/raw/official/2026-12-21/23/races/11.metadata.json"
+        "data/raw/official/2026-12-21/19/races/11.html",
+        "data/raw/official/2026-12-21/19/races/11.metadata.json"
       ],
-      "started_at": "2026-12-21T05:29:30.019Z",
-      "finished_at": "2026-12-21T05:29:30.207Z",
+      "started_at": "2026-12-21T15:04:35.880Z",
+      "finished_at": "2026-12-21T15:04:36.104Z",
       "error": null
     },
     {
       "date": "2026-12-21",
-      "venue_code": "23",
-      "venue_name": "唐津",
-      "race_id": "2026-12-21-23-12",
+      "venue_code": "19",
+      "venue_name": "下関",
+      "race_id": "2026-12-21-19-12",
       "race_no": 12,
-      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=12&jcd=23&hd=20261221",
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=12&jcd=19&hd=20261221",
       "live": true,
       "status": "saved",
       "http_status": 200,
-      "bytes": 59024,
+      "bytes": 59248,
       "title": "結果｜BOAT RACE オフィシャルウェブサイト",
       "has_race_detail_content": true,
       "saved_files": [
-        "data/raw/official/2026-12-21/23/races/12.html",
-        "data/raw/official/2026-12-21/23/races/12.metadata.json"
+        "data/raw/official/2026-12-21/19/races/12.html",
+        "data/raw/official/2026-12-21/19/races/12.metadata.json"
       ],
-      "started_at": "2026-12-21T05:29:32.009Z",
-      "finished_at": "2026-12-21T05:29:32.212Z",
+      "started_at": "2026-12-21T15:04:37.905Z",
+      "finished_at": "2026-12-21T15:04:38.220Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "20",
+      "venue_name": "若松",
+      "race_id": "2026-12-21-20-1",
+      "race_no": 1,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=1&jcd=20&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 58926,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/20/races/01.html",
+        "data/raw/official/2026-12-21/20/races/01.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:04:40.023Z",
+      "finished_at": "2026-12-21T15:04:40.466Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "20",
+      "venue_name": "若松",
+      "race_id": "2026-12-21-20-2",
+      "race_no": 2,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=2&jcd=20&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 58911,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/20/races/02.html",
+        "data/raw/official/2026-12-21/20/races/02.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:04:42.266Z",
+      "finished_at": "2026-12-21T15:04:42.530Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "20",
+      "venue_name": "若松",
+      "race_id": "2026-12-21-20-3",
+      "race_no": 3,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=3&jcd=20&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 58921,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/20/races/03.html",
+        "data/raw/official/2026-12-21/20/races/03.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:04:44.332Z",
+      "finished_at": "2026-12-21T15:04:44.743Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "20",
+      "venue_name": "若松",
+      "race_id": "2026-12-21-20-4",
+      "race_no": 4,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=4&jcd=20&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 58920,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/20/races/04.html",
+        "data/raw/official/2026-12-21/20/races/04.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:04:46.545Z",
+      "finished_at": "2026-12-21T15:04:47.108Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "20",
+      "venue_name": "若松",
+      "race_id": "2026-12-21-20-5",
+      "race_no": 5,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=5&jcd=20&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 58973,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/20/races/05.html",
+        "data/raw/official/2026-12-21/20/races/05.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:04:48.909Z",
+      "finished_at": "2026-12-21T15:04:49.123Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "20",
+      "venue_name": "若松",
+      "race_id": "2026-12-21-20-6",
+      "race_no": 6,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=6&jcd=20&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 58926,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/20/races/06.html",
+        "data/raw/official/2026-12-21/20/races/06.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:04:50.926Z",
+      "finished_at": "2026-12-21T15:04:51.149Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "20",
+      "venue_name": "若松",
+      "race_id": "2026-12-21-20-7",
+      "race_no": 7,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=7&jcd=20&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 58913,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/20/races/07.html",
+        "data/raw/official/2026-12-21/20/races/07.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:04:52.951Z",
+      "finished_at": "2026-12-21T15:04:53.257Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "20",
+      "venue_name": "若松",
+      "race_id": "2026-12-21-20-8",
+      "race_no": 8,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=8&jcd=20&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 58910,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/20/races/08.html",
+        "data/raw/official/2026-12-21/20/races/08.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:04:55.059Z",
+      "finished_at": "2026-12-21T15:04:55.277Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "20",
+      "venue_name": "若松",
+      "race_id": "2026-12-21-20-9",
+      "race_no": 9,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=9&jcd=20&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 58907,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/20/races/09.html",
+        "data/raw/official/2026-12-21/20/races/09.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:04:57.080Z",
+      "finished_at": "2026-12-21T15:04:57.293Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "20",
+      "venue_name": "若松",
+      "race_id": "2026-12-21-20-10",
+      "race_no": 10,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=10&jcd=20&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 58912,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/20/races/10.html",
+        "data/raw/official/2026-12-21/20/races/10.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:04:59.095Z",
+      "finished_at": "2026-12-21T15:04:59.296Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "20",
+      "venue_name": "若松",
+      "race_id": "2026-12-21-20-11",
+      "race_no": 11,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=11&jcd=20&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 58914,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/20/races/11.html",
+        "data/raw/official/2026-12-21/20/races/11.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:05:01.097Z",
+      "finished_at": "2026-12-21T15:05:01.662Z",
+      "error": null
+    },
+    {
+      "date": "2026-12-21",
+      "venue_code": "20",
+      "venue_name": "若松",
+      "race_id": "2026-12-21-20-12",
+      "race_no": 12,
+      "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=12&jcd=20&hd=20261221",
+      "live": true,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 58912,
+      "title": "結果｜BOAT RACE オフィシャルウェブサイト",
+      "has_race_detail_content": true,
+      "saved_files": [
+        "data/raw/official/2026-12-21/20/races/12.html",
+        "data/raw/official/2026-12-21/20/races/12.metadata.json"
+      ],
+      "started_at": "2026-12-21T15:05:03.463Z",
+      "finished_at": "2026-12-21T15:05:03.742Z",
       "error": null
     }
   ],
-  "generated_at": "2026-12-21T05:29:34.014Z",
+  "generated_at": "2026-12-21T15:05:05.544Z",
   "compliance_note": "的中や利益を保証するものではありません。生活費とは分けた予算内で楽しむためのデータ活用を目的とし、見送り判断も重視します。"
 }
