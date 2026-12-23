@@ -9,9 +9,9 @@
   },
   "counts": {
     "total": 24,
-    "saved": 0,
+    "saved": 24,
     "dry_run": 0,
-    "http_error": 24,
+    "http_error": 0,
     "error": 0
   },
   "results": [
@@ -21,17 +21,17 @@
       "venue_name": "桐生",
       "source": "BOAT RACE OFFICIAL WEB",
       "url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261223&jcd=01",
-      "status": "http_error",
-      "http_status": 403,
-      "bytes": 409,
-      "title": "Access Denied",
-      "has_result_content": false,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 143221,
+      "title": "結果一覧｜BOAT RACE オフィシャルウェブサイト",
+      "has_result_content": true,
       "saved_files": [
         "data/raw/official/2026-12-23/01/resultlist.html",
         "data/raw/official/2026-12-23/01/metadata.json"
       ],
-      "started_at": "2026-12-23T13:38:34.929Z",
-      "finished_at": "2026-12-23T13:38:35.109Z",
+      "started_at": "2026-12-23T18:56:53.426Z",
+      "finished_at": "2026-12-23T18:56:53.841Z",
       "error": null
     },
     {
@@ -40,17 +40,17 @@
       "venue_name": "戸田",
       "source": "BOAT RACE OFFICIAL WEB",
       "url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261223&jcd=02",
-      "status": "http_error",
-      "http_status": 403,
-      "bytes": 409,
-      "title": "Access Denied",
-      "has_result_content": false,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 143426,
+      "title": "結果一覧｜BOAT RACE オフィシャルウェブサイト",
+      "has_result_content": true,
       "saved_files": [
         "data/raw/official/2026-12-23/02/resultlist.html",
         "data/raw/official/2026-12-23/02/metadata.json"
       ],
-      "started_at": "2026-12-23T13:38:37.612Z",
-      "finished_at": "2026-12-23T13:38:37.658Z",
+      "started_at": "2026-12-23T18:56:56.343Z",
+      "finished_at": "2026-12-23T18:56:56.663Z",
       "error": null
     },
     {
@@ -59,17 +59,17 @@
       "venue_name": "江戸川",
       "source": "BOAT RACE OFFICIAL WEB",
       "url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261223&jcd=03",
-      "status": "http_error",
-      "http_status": 403,
-      "bytes": 409,
-      "title": "Access Denied",
-      "has_result_content": false,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 14320,
+      "title": "BOAT RACE オフィシャルウェブサイト",
+      "has_result_content": true,
       "saved_files": [
         "data/raw/official/2026-12-23/03/resultlist.html",
         "data/raw/official/2026-12-23/03/metadata.json"
       ],
-      "started_at": "2026-12-23T13:38:40.161Z",
-      "finished_at": "2026-12-23T13:38:40.197Z",
+      "started_at": "2026-12-23T18:56:59.165Z",
+      "finished_at": "2026-12-23T18:56:59.347Z",
       "error": null
     },
     {
@@ -78,17 +78,17 @@
       "venue_name": "平和島",
       "source": "BOAT RACE OFFICIAL WEB",
       "url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261223&jcd=04",
-      "status": "http_error",
-      "http_status": 403,
-      "bytes": 409,
-      "title": "Access Denied",
-      "has_result_content": false,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 14320,
+      "title": "BOAT RACE オフィシャルウェブサイト",
+      "has_result_content": true,
       "saved_files": [
         "data/raw/official/2026-12-23/04/resultlist.html",
         "data/raw/official/2026-12-23/04/metadata.json"
       ],
-      "started_at": "2026-12-23T13:38:42.699Z",
-      "finished_at": "2026-12-23T13:38:42.733Z",
+      "started_at": "2026-12-23T18:57:01.847Z",
+      "finished_at": "2026-12-23T18:57:02.035Z",
       "error": null
     },
     {
@@ -97,17 +97,17 @@
       "venue_name": "多摩川",
       "source": "BOAT RACE OFFICIAL WEB",
       "url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261223&jcd=05",
-      "status": "http_error",
-      "http_status": 403,
-      "bytes": 409,
-      "title": "Access Denied",
-      "has_result_content": false,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 14320,
+      "title": "BOAT RACE オフィシャルウェブサイト",
+      "has_result_content": true,
       "saved_files": [
         "data/raw/official/2026-12-23/05/resultlist.html",
         "data/raw/official/2026-12-23/05/metadata.json"
       ],
-      "started_at": "2026-12-23T13:38:45.235Z",
-      "finished_at": "2026-12-23T13:38:45.317Z",
+      "started_at": "2026-12-23T18:57:04.537Z",
+      "finished_at": "2026-12-23T18:57:05.086Z",
       "error": null
     },
     {
@@ -116,17 +116,17 @@
       "venue_name": "浜名湖",
       "source": "BOAT RACE OFFICIAL WEB",
       "url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261223&jcd=06",
-      "status": "http_error",
-      "http_status": 403,
-      "bytes": 409,
-      "title": "Access Denied",
-      "has_result_content": false,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 143392,
+      "title": "結果一覧｜BOAT RACE オフィシャルウェブサイト",
+      "has_result_content": true,
       "saved_files": [
         "data/raw/official/2026-12-23/06/resultlist.html",
         "data/raw/official/2026-12-23/06/metadata.json"
       ],
-      "started_at": "2026-12-23T13:38:47.818Z",
-      "finished_at": "2026-12-23T13:38:47.862Z",
+      "started_at": "2026-12-23T18:57:07.610Z",
+      "finished_at": "2026-12-23T18:57:08.033Z",
       "error": null
     },
     {
@@ -135,17 +135,17 @@
       "venue_name": "蒲郡",
       "source": "BOAT RACE OFFICIAL WEB",
       "url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261223&jcd=07",
-      "status": "http_error",
-      "http_status": 403,
-      "bytes": 409,
-      "title": "Access Denied",
-      "has_result_content": false,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 14320,
+      "title": "BOAT RACE オフィシャルウェブサイト",
+      "has_result_content": true,
       "saved_files": [
         "data/raw/official/2026-12-23/07/resultlist.html",
         "data/raw/official/2026-12-23/07/metadata.json"
       ],
-      "started_at": "2026-12-23T13:38:50.365Z",
-      "finished_at": "2026-12-23T13:38:50.403Z",
+      "started_at": "2026-12-23T18:57:10.536Z",
+      "finished_at": "2026-12-23T18:57:10.805Z",
       "error": null
     },
     {
@@ -154,17 +154,17 @@
       "venue_name": "常滑",
       "source": "BOAT RACE OFFICIAL WEB",
       "url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261223&jcd=08",
-      "status": "http_error",
-      "http_status": 403,
-      "bytes": 409,
-      "title": "Access Denied",
-      "has_result_content": false,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 143204,
+      "title": "結果一覧｜BOAT RACE オフィシャルウェブサイト",
+      "has_result_content": true,
       "saved_files": [
         "data/raw/official/2026-12-23/08/resultlist.html",
         "data/raw/official/2026-12-23/08/metadata.json"
       ],
-      "started_at": "2026-12-23T13:38:52.904Z",
-      "finished_at": "2026-12-23T13:38:54.019Z",
+      "started_at": "2026-12-23T18:57:13.307Z",
+      "finished_at": "2026-12-23T18:57:13.580Z",
       "error": null
     },
     {
@@ -173,17 +173,17 @@
       "venue_name": "津",
       "source": "BOAT RACE OFFICIAL WEB",
       "url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261223&jcd=09",
-      "status": "http_error",
-      "http_status": 403,
-      "bytes": 409,
-      "title": "Access Denied",
-      "has_result_content": false,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 143554,
+      "title": "結果一覧｜BOAT RACE オフィシャルウェブサイト",
+      "has_result_content": true,
       "saved_files": [
         "data/raw/official/2026-12-23/09/resultlist.html",
         "data/raw/official/2026-12-23/09/metadata.json"
       ],
-      "started_at": "2026-12-23T13:38:56.521Z",
-      "finished_at": "2026-12-23T13:38:56.647Z",
+      "started_at": "2026-12-23T18:57:16.082Z",
+      "finished_at": "2026-12-23T18:57:16.365Z",
       "error": null
     },
     {
@@ -192,17 +192,17 @@
       "venue_name": "三国",
       "source": "BOAT RACE OFFICIAL WEB",
       "url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261223&jcd=10",
-      "status": "http_error",
-      "http_status": 403,
-      "bytes": 409,
-      "title": "Access Denied",
-      "has_result_content": false,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 14320,
+      "title": "BOAT RACE オフィシャルウェブサイト",
+      "has_result_content": true,
       "saved_files": [
         "data/raw/official/2026-12-23/10/resultlist.html",
         "data/raw/official/2026-12-23/10/metadata.json"
       ],
-      "started_at": "2026-12-23T13:38:59.149Z",
-      "finished_at": "2026-12-23T13:38:59.185Z",
+      "started_at": "2026-12-23T18:57:18.866Z",
+      "finished_at": "2026-12-23T18:57:19.087Z",
       "error": null
     },
     {
@@ -211,17 +211,17 @@
       "venue_name": "びわこ",
       "source": "BOAT RACE OFFICIAL WEB",
       "url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261223&jcd=11",
-      "status": "http_error",
-      "http_status": 403,
-      "bytes": 409,
-      "title": "Access Denied",
-      "has_result_content": false,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 143353,
+      "title": "結果一覧｜BOAT RACE オフィシャルウェブサイト",
+      "has_result_content": true,
       "saved_files": [
         "data/raw/official/2026-12-23/11/resultlist.html",
         "data/raw/official/2026-12-23/11/metadata.json"
       ],
-      "started_at": "2026-12-23T13:39:01.687Z",
-      "finished_at": "2026-12-23T13:39:01.726Z",
+      "started_at": "2026-12-23T18:57:21.590Z",
+      "finished_at": "2026-12-23T18:57:21.827Z",
       "error": null
     },
     {
@@ -230,17 +230,17 @@
       "venue_name": "住之江",
       "source": "BOAT RACE OFFICIAL WEB",
       "url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261223&jcd=12",
-      "status": "http_error",
-      "http_status": 403,
-      "bytes": 409,
-      "title": "Access Denied",
-      "has_result_content": false,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 14320,
+      "title": "BOAT RACE オフィシャルウェブサイト",
+      "has_result_content": true,
       "saved_files": [
         "data/raw/official/2026-12-23/12/resultlist.html",
         "data/raw/official/2026-12-23/12/metadata.json"
       ],
-      "started_at": "2026-12-23T13:39:04.228Z",
-      "finished_at": "2026-12-23T13:39:04.267Z",
+      "started_at": "2026-12-23T18:57:24.331Z",
+      "finished_at": "2026-12-23T18:57:24.523Z",
       "error": null
     },
     {
@@ -249,17 +249,17 @@
       "venue_name": "尼崎",
       "source": "BOAT RACE OFFICIAL WEB",
       "url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261223&jcd=13",
-      "status": "http_error",
-      "http_status": 403,
-      "bytes": 409,
-      "title": "Access Denied",
-      "has_result_content": false,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 143213,
+      "title": "結果一覧｜BOAT RACE オフィシャルウェブサイト",
+      "has_result_content": true,
       "saved_files": [
         "data/raw/official/2026-12-23/13/resultlist.html",
         "data/raw/official/2026-12-23/13/metadata.json"
       ],
-      "started_at": "2026-12-23T13:39:06.770Z",
-      "finished_at": "2026-12-23T13:39:06.805Z",
+      "started_at": "2026-12-23T18:57:27.025Z",
+      "finished_at": "2026-12-23T18:57:27.286Z",
       "error": null
     },
     {
@@ -268,17 +268,17 @@
       "venue_name": "鳴門",
       "source": "BOAT RACE OFFICIAL WEB",
       "url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261223&jcd=14",
-      "status": "http_error",
-      "http_status": 403,
-      "bytes": 409,
-      "title": "Access Denied",
-      "has_result_content": false,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 14320,
+      "title": "BOAT RACE オフィシャルウェブサイト",
+      "has_result_content": true,
       "saved_files": [
         "data/raw/official/2026-12-23/14/resultlist.html",
         "data/raw/official/2026-12-23/14/metadata.json"
       ],
-      "started_at": "2026-12-23T13:39:09.307Z",
-      "finished_at": "2026-12-23T13:39:09.351Z",
+      "started_at": "2026-12-23T18:57:29.788Z",
+      "finished_at": "2026-12-23T18:57:29.979Z",
       "error": null
     },
     {
@@ -287,17 +287,17 @@
       "venue_name": "丸亀",
       "source": "BOAT RACE OFFICIAL WEB",
       "url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261223&jcd=15",
-      "status": "http_error",
-      "http_status": 403,
-      "bytes": 409,
-      "title": "Access Denied",
-      "has_result_content": false,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 143236,
+      "title": "結果一覧｜BOAT RACE オフィシャルウェブサイト",
+      "has_result_content": true,
       "saved_files": [
         "data/raw/official/2026-12-23/15/resultlist.html",
         "data/raw/official/2026-12-23/15/metadata.json"
       ],
-      "started_at": "2026-12-23T13:39:11.853Z",
-      "finished_at": "2026-12-23T13:39:11.888Z",
+      "started_at": "2026-12-23T18:57:32.481Z",
+      "finished_at": "2026-12-23T18:57:32.881Z",
       "error": null
     },
     {
@@ -306,17 +306,17 @@
       "venue_name": "児島",
       "source": "BOAT RACE OFFICIAL WEB",
       "url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261223&jcd=16",
-      "status": "http_error",
-      "http_status": 403,
-      "bytes": 409,
-      "title": "Access Denied",
-      "has_result_content": false,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 143423,
+      "title": "結果一覧｜BOAT RACE オフィシャルウェブサイト",
+      "has_result_content": true,
       "saved_files": [
         "data/raw/official/2026-12-23/16/resultlist.html",
         "data/raw/official/2026-12-23/16/metadata.json"
       ],
-      "started_at": "2026-12-23T13:39:14.390Z",
-      "finished_at": "2026-12-23T13:39:14.454Z",
+      "started_at": "2026-12-23T18:57:35.383Z",
+      "finished_at": "2026-12-23T18:57:35.647Z",
       "error": null
     },
     {
@@ -325,17 +325,17 @@
       "venue_name": "宮島",
       "source": "BOAT RACE OFFICIAL WEB",
       "url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261223&jcd=17",
-      "status": "http_error",
-      "http_status": 403,
-      "bytes": 409,
-      "title": "Access Denied",
-      "has_result_content": false,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 14320,
+      "title": "BOAT RACE オフィシャルウェブサイト",
+      "has_result_content": true,
       "saved_files": [
         "data/raw/official/2026-12-23/17/resultlist.html",
         "data/raw/official/2026-12-23/17/metadata.json"
       ],
-      "started_at": "2026-12-23T13:39:16.956Z",
-      "finished_at": "2026-12-23T13:39:16.997Z",
+      "started_at": "2026-12-23T18:57:38.158Z",
+      "finished_at": "2026-12-23T18:57:38.364Z",
       "error": null
     },
     {
@@ -344,17 +344,17 @@
       "venue_name": "徳山",
       "source": "BOAT RACE OFFICIAL WEB",
       "url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261223&jcd=18",
-      "status": "http_error",
-      "http_status": 403,
-      "bytes": 409,
-      "title": "Access Denied",
-      "has_result_content": false,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 143300,
+      "title": "結果一覧｜BOAT RACE オフィシャルウェブサイト",
+      "has_result_content": true,
       "saved_files": [
         "data/raw/official/2026-12-23/18/resultlist.html",
         "data/raw/official/2026-12-23/18/metadata.json"
       ],
-      "started_at": "2026-12-23T13:39:19.500Z",
-      "finished_at": "2026-12-23T13:39:19.537Z",
+      "started_at": "2026-12-23T18:57:40.866Z",
+      "finished_at": "2026-12-23T18:57:41.281Z",
       "error": null
     },
     {
@@ -363,17 +363,17 @@
       "venue_name": "下関",
       "source": "BOAT RACE OFFICIAL WEB",
       "url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261223&jcd=19",
-      "status": "http_error",
-      "http_status": 403,
-      "bytes": 409,
-      "title": "Access Denied",
-      "has_result_content": false,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 143503,
+      "title": "結果一覧｜BOAT RACE オフィシャルウェブサイト",
+      "has_result_content": true,
       "saved_files": [
         "data/raw/official/2026-12-23/19/resultlist.html",
         "data/raw/official/2026-12-23/19/metadata.json"
       ],
-      "started_at": "2026-12-23T13:39:22.040Z",
-      "finished_at": "2026-12-23T13:39:22.075Z",
+      "started_at": "2026-12-23T18:57:43.783Z",
+      "finished_at": "2026-12-23T18:57:44.099Z",
       "error": null
     },
     {
@@ -382,17 +382,17 @@
       "venue_name": "若松",
       "source": "BOAT RACE OFFICIAL WEB",
       "url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261223&jcd=20",
-      "status": "http_error",
-      "http_status": 403,
-      "bytes": 409,
-      "title": "Access Denied",
-      "has_result_content": false,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 143188,
+      "title": "結果一覧｜BOAT RACE オフィシャルウェブサイト",
+      "has_result_content": true,
       "saved_files": [
         "data/raw/official/2026-12-23/20/resultlist.html",
         "data/raw/official/2026-12-23/20/metadata.json"
       ],
-      "started_at": "2026-12-23T13:39:24.577Z",
-      "finished_at": "2026-12-23T13:39:24.618Z",
+      "started_at": "2026-12-23T18:57:46.601Z",
+      "finished_at": "2026-12-23T18:57:46.890Z",
       "error": null
     },
     {
@@ -401,17 +401,17 @@
       "venue_name": "芦屋",
       "source": "BOAT RACE OFFICIAL WEB",
       "url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261223&jcd=21",
-      "status": "http_error",
-      "http_status": 403,
-      "bytes": 409,
-      "title": "Access Denied",
-      "has_result_content": false,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 143522,
+      "title": "結果一覧｜BOAT RACE オフィシャルウェブサイト",
+      "has_result_content": true,
       "saved_files": [
         "data/raw/official/2026-12-23/21/resultlist.html",
         "data/raw/official/2026-12-23/21/metadata.json"
       ],
-      "started_at": "2026-12-23T13:39:27.120Z",
-      "finished_at": "2026-12-23T13:39:27.157Z",
+      "started_at": "2026-12-23T18:57:49.392Z",
+      "finished_at": "2026-12-23T18:57:49.646Z",
       "error": null
     },
     {
@@ -420,17 +420,17 @@
       "venue_name": "福岡",
       "source": "BOAT RACE OFFICIAL WEB",
       "url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261223&jcd=22",
-      "status": "http_error",
-      "http_status": 403,
-      "bytes": 409,
-      "title": "Access Denied",
-      "has_result_content": false,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 14320,
+      "title": "BOAT RACE オフィシャルウェブサイト",
+      "has_result_content": true,
       "saved_files": [
         "data/raw/official/2026-12-23/22/resultlist.html",
         "data/raw/official/2026-12-23/22/metadata.json"
       ],
-      "started_at": "2026-12-23T13:39:29.660Z",
-      "finished_at": "2026-12-23T13:39:29.693Z",
+      "started_at": "2026-12-23T18:57:52.148Z",
+      "finished_at": "2026-12-23T18:57:52.449Z",
       "error": null
     },
     {
@@ -439,17 +439,17 @@
       "venue_name": "唐津",
       "source": "BOAT RACE OFFICIAL WEB",
       "url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261223&jcd=23",
-      "status": "http_error",
-      "http_status": 403,
-      "bytes": 409,
-      "title": "Access Denied",
-      "has_result_content": false,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 143370,
+      "title": "結果一覧｜BOAT RACE オフィシャルウェブサイト",
+      "has_result_content": true,
       "saved_files": [
         "data/raw/official/2026-12-23/23/resultlist.html",
         "data/raw/official/2026-12-23/23/metadata.json"
       ],
-      "started_at": "2026-12-23T13:39:32.195Z",
-      "finished_at": "2026-12-23T13:39:32.228Z",
+      "started_at": "2026-12-23T18:57:54.951Z",
+      "finished_at": "2026-12-23T18:57:55.427Z",
       "error": null
     },
     {
@@ -458,17 +458,17 @@
       "venue_name": "大村",
       "source": "BOAT RACE OFFICIAL WEB",
       "url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261223&jcd=24",
-      "status": "http_error",
-      "http_status": 403,
-      "bytes": 409,
-      "title": "Access Denied",
-      "has_result_content": false,
+      "status": "saved",
+      "http_status": 200,
+      "bytes": 14320,
+      "title": "BOAT RACE オフィシャルウェブサイト",
+      "has_result_content": true,
       "saved_files": [
         "data/raw/official/2026-12-23/24/resultlist.html",
         "data/raw/official/2026-12-23/24/metadata.json"
       ],
-      "started_at": "2026-12-23T13:39:34.730Z",
-      "finished_at": "2026-12-23T13:39:34.767Z",
+      "started_at": "2026-12-23T18:57:57.929Z",
+      "finished_at": "2026-12-23T18:57:58.229Z",
       "error": null
     }
   ]
