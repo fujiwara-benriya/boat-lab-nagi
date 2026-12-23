@@ -4,15 +4,15 @@
   "venue_name": "唐津",
   "source": "BOAT RACE OFFICIAL WEB",
   "url": "https://www.boatrace.jp/owpc/pc/race/resultlist?hd=20261223&jcd=23",
-  "status": "saved",
-  "http_status": 200,
-  "bytes": 143324,
-  "title": "結果一覧｜BOAT RACE オフィシャルウェブサイト",
-  "has_result_content": true,
+  "status": "http_error",
+  "http_status": 403,
+  "bytes": 409,
+  "title": "Access Denied",
+  "has_result_content": false,
   "saved_files": [
     "data/raw/official/2026-12-23/23/resultlist.html"
   ],
-  "started_at": "2026-12-23T05:53:24.411Z",
-  "finished_at": "2026-12-23T05:53:24.690Z",
+  "started_at": "2026-12-23T13:39:32.195Z",
+  "finished_at": "2026-12-23T13:39:32.228Z",
   "error": null
 }

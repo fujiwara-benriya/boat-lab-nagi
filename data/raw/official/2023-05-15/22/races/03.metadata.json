@@ -6,15 +6,15 @@
   "race_no": 3,
   "source_url": "https://www.boatrace.jp/owpc/pc/race/raceresult?rno=3&jcd=22&hd=20230515",
   "live": true,
-  "status": "saved",
-  "http_status": 200,
-  "bytes": 59072,
-  "title": "結果｜BOAT RACE オフィシャルウェブサイト",
-  "has_race_detail_content": true,
+  "status": "http_error",
+  "http_status": 403,
+  "bytes": 409,
+  "title": "Access Denied",
+  "has_race_detail_content": false,
   "saved_files": [
     "data/raw/official/2023-05-15/22/races/03.html"
   ],
-  "started_at": "2026-12-23T06:06:19.471Z",
-  "finished_at": "2026-12-23T06:06:19.663Z",
+  "started_at": "2026-12-23T13:48:10.836Z",
+  "finished_at": "2026-12-23T13:48:10.868Z",
   "error": null
 }

@@ -4,9 +4,9 @@
 - live: true
 - 取得元: BOAT RACE OFFICIAL WEB resultlist
 - 合計: 24
-- 保存: 24
+- 保存: 0
 - DRY_RUN: 0
-- HTTPエラー: 0
+- HTTPエラー: 24
 - 例外: 0
 - 保存先: `data/raw/official/2026-12-23/`
 - ログ: `logs/collection/2026-12-23/race-results-collection-log.json`
