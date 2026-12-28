@@ -3,7 +3,7 @@
 - 対象期間: 2023-05-14 to 2026-12-28
 - live: true
 - 対象日数: 1325
-- 完了日数: 1325
+- 完了日数: 1326
 - skip日数: 1324
 - failed日数: 0
 - raw保存先: `data/raw/official/YYYY-MM-DD/`
